@@ -26,9 +26,12 @@ let stats = {};
 
 let isNewWordsMode = false;
 let isWrongReviewMode = false;
+let isDailyReviewMode = false;
+const RECENT_RESULTS_LIMIT = 10;
+const DAILY_REVIEW_INTERVALS = [1, 3, 7, 15, 30, 60, 120];
 
 function isProgressiveStudyMode() {
-  return isNewWordsMode || isWrongReviewMode;
+  return !isDailyReviewMode && (isNewWordsMode || isWrongReviewMode);
 }
 let newWordsPool = [];
 let newWordsActiveCount = 1;
@@ -188,6 +191,8 @@ const sourceTitleFilterLabel = document.querySelector("#sourceTitleFilterLabel")
 const sourceTitleFilterGroup = document.querySelector("#sourceTitleFilterGroup");
 
 const startSessionButton = document.querySelector("#startSessionButton");
+const dailyReviewButton = document.querySelector("#dailyReviewButton");
+const dailyReviewInfo = document.querySelector("#dailyReviewInfo");
 const backToSetupButton = document.querySelector("#backToSetupButton");
 const setupMessage = document.querySelector("#setupMessage");
 
@@ -319,6 +324,7 @@ function showScreen(screen) {
 
   updateHeldNewWordsUI();
   updateUniqueCardsCounter();
+  if (screen === setupScreen) updateDailyReviewUI();
 }
 
 const questionLabel = document.querySelector("#questionLabel");
@@ -429,6 +435,7 @@ async function loadCards() {
 
     fillFilterOptions();
     updateModeUI();
+    updateDailyReviewUI();
   } catch (error) {
     console.error(error);
     setupMessage.textContent = "Erro ao carregar os cards. Verifique data/words.json.";
@@ -516,7 +523,110 @@ function getCardStats(cardId) {
     stats[key].forms = {};
   }
 
+  ensureRecentResults(stats[key]);
   return stats[key];
+}
+
+// Janela móvel real por ID. Dados antigos não armazenavam a sequência completa.
+function ensureRecentResults(cardStats, isForm = false) {
+  if (Array.isArray(cardStats.recentResults)) return;
+  const correct = Math.max(0, Number(cardStats.correct) || 0);
+  const wrong = Math.max(0, Number(cardStats.wrong) || 0);
+  const knownStreak = cardStats.lastResult === "correct"
+    ? Math.min(RECENT_RESULTS_LIMIT, correct, Math.max(1, isForm ? 1 : (Number(cardStats.streak) || 0)))
+    : 0;
+  cardStats.recentResults = knownStreak > 0
+    ? Array(knownStreak).fill(true)
+    : (cardStats.lastResult === "wrong" && wrong > 0 ? [false] : []);
+  const knownWrong = cardStats.recentResults.includes(false) ? 1 : 0;
+  const pendingWrong = Math.max(0, wrong - (isForm ? 0 : (Number(cardStats.priorityWrongForgiven) || 0)));
+  cardStats.legacyRecentPending = cardStats.recentResults.length < RECENT_RESULTS_LIMIT && pendingWrong > knownWrong;
+}
+
+function appendRecentResult(cardStats, isCorrect, isForm = false) {
+  ensureRecentResults(cardStats, isForm);
+  cardStats.recentResults.push(Boolean(isCorrect));
+  cardStats.recentResults = cardStats.recentResults.slice(-RECENT_RESULTS_LIMIT);
+  if (cardStats.recentResults.length >= RECENT_RESULTS_LIMIT) cardStats.legacyRecentPending = false;
+}
+
+function getRecentCardResults(cardStats, isForm = false) {
+  if (!cardStats) return { correct: 0, wrong: 0, total: 0, pendingLegacy: false };
+  ensureRecentResults(cardStats, isForm);
+  const results = cardStats.recentResults.slice(-RECENT_RESULTS_LIMIT);
+  const wrong = results.filter(result => result === false).length;
+  return { correct: results.filter(result => result === true).length, wrong,
+    total: results.length, pendingLegacy: Boolean(cardStats.legacyRecentPending) && results.length < RECENT_RESULTS_LIMIT };
+}
+
+function hasRecentErrors(cardStats) {
+  const recent = getRecentCardResults(cardStats);
+  return recent.wrong > 0 || recent.pendingLegacy;
+}
+
+// Datas locais, sem depender de UTC ou de períodos de 24 horas.
+function dailyDateKey(date = new Date()) {
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+}
+
+function dailyDateAfter(date, days) {
+  const next = new Date(date.getTime());
+  next.setDate(next.getDate() + days);
+  return dailyDateKey(next);
+}
+
+function ensureDailySchedule(cardStats, now = new Date()) {
+  if (cardStats.dailyReview && typeof cardStats.dailyReview.due === "string") return cardStats.dailyReview;
+  const last = new Date(cardStats.lastAnsweredAt || cardStats.lastSeen || "invalid");
+  // Primeira exposição: amanhã. Progresso antigo sem data conhecida: hoje.
+  const studied = (cardStats.seen || 0) > 0 || (cardStats.correct || 0) + (cardStats.wrong || 0) > 0;
+  cardStats.dailyReview = { step: 0, due: Number.isFinite(last.getTime())
+    ? dailyDateAfter(last, DAILY_REVIEW_INTERVALS[0])
+    : (studied ? dailyDateKey(now) : dailyDateAfter(now, DAILY_REVIEW_INTERVALS[0])) };
+  return cardStats.dailyReview;
+}
+
+function updateDailySchedule(cardStats, isCorrect, now = new Date()) {
+  const schedule = ensureDailySchedule(cardStats, now);
+  if (schedule.due > dailyDateKey(now)) return; // não promove duas vezes no mesmo dia
+  schedule.step = isCorrect
+    ? Math.min(DAILY_REVIEW_INTERVALS.length - 1, Math.max(0, Number(schedule.step) || 0) + 1)
+    : 0;
+  schedule.due = dailyDateAfter(now, DAILY_REVIEW_INTERVALS[schedule.step]);
+  schedule.lastReviewedOn = dailyDateKey(now);
+}
+
+function getDailyReviewCards(now = new Date()) {
+  const today = dailyDateKey(now);
+  const unique = new Map();
+  for (const card of allCards) {
+    const cardStats = getExistingCardStats(card.id);
+    if (!cardStats || !((cardStats.seen || 0) > 0 || (cardStats.correct || 0) + (cardStats.wrong || 0) > 0)) continue;
+    if (ensureDailySchedule(cardStats, now).due <= today) unique.set(String(card.id), card);
+  }
+  return [...unique.values()].sort((a, b) => {
+    const dateOrder = stats[String(a.id)].dailyReview.due.localeCompare(stats[String(b.id)].dailyReview.due);
+    if (dateOrder) return dateOrder;
+    return getRecentCardResults(stats[String(b.id)]).wrong - getRecentCardResults(stats[String(a.id)]).wrong || a.order - b.order;
+  });
+}
+
+function updateDailyReviewUI() {
+  const due = getDailyReviewCards();
+  const eligible = getCardsAvailableForDirection(due);
+  dailyReviewButton.disabled = eligible.length === 0;
+  dailyReviewInfo.textContent = eligible.length === due.length
+    ? `${due.length} palavra(s) para revisar hoje · todos os capítulos e temas`
+    : `${eligible.length} de ${due.length} palavra(s) para revisar hoje têm áudio. Troque a direção para revisar as demais.`;
+}
+
+function startDailyReviewSession() {
+  const selected = getCardsAvailableForDirection(getDailyReviewCards());
+  if (!selected.length) { updateDailyReviewUI(); return; }
+  isWrongReviewMode = false;
+  isDailyReviewMode = true;
+  beginStudySession(selected);
+  window.scrollTo({ top: 0, behavior: "auto" });
 }
 
 function calculateInitialMastery(cardStats) {
@@ -530,9 +640,11 @@ function calculateInitialMastery(cardStats) {
   return clamp(correct - wrong * 2, -6, 8);
 }
 
-function updateCardStats(card, isCorrect, formOverride = null, answerDetail = null) {
+function updateCardStats(card, isCorrect, formOverride = null, answerDetail = null, dailyAnswer = false) {
   const cardStats = getCardStats(card.id);
   const now = new Date();
+  ensureDailySchedule(cardStats, now);
+  appendRecentResult(cardStats, isCorrect);
 
   // Guarda o estado ANTES da resposta atual
   const previousMastery = cardStats.mastery || 0;
@@ -588,6 +700,7 @@ function updateCardStats(card, isCorrect, formOverride = null, answerDetail = nu
     }
 
     const formStats = cardStats.forms[formKey];
+    appendRecentResult(formStats, isCorrect, true);
     formStats.seen++;
     formStats[isCorrect ? "correct" : "wrong"]++;
     formStats.lastResult = isCorrect ? "correct" : "wrong";
@@ -610,6 +723,7 @@ function updateCardStats(card, isCorrect, formOverride = null, answerDetail = nu
     }
   }
 
+  if (dailyAnswer) updateDailySchedule(cardStats, isCorrect, now);
   cardStats.priority = calculateCardPriority(cardStats);
 
   saveStats();
@@ -880,6 +994,7 @@ function startSession() {
   }
 
   isWrongReviewMode = false;
+  isDailyReviewMode = false;
   beginStudySession(selectedCards);
 }
 
@@ -894,6 +1009,7 @@ function startWrongReviewSession() {
   }
 
   isWrongReviewMode = true;
+  isDailyReviewMode = false;
   beginStudySession(selectedCards);
   window.scrollTo({ top: 0, behavior: "auto" });
 }
@@ -902,7 +1018,9 @@ function beginStudySession(selectedCards) {
   resetHeldNewWordsSession();
   baseSessionCards = [...selectedCards];
 
-  if (isProgressiveStudyMode()) {
+  if (isDailyReviewMode) {
+    cards = baseSessionCards.map(createStudyOccurrence);
+  } else if (isProgressiveStudyMode()) {
     startNewWordsSession(baseSessionCards);
   } else {
     cards = buildFirstRoundDeck(baseSessionCards);
@@ -996,65 +1114,27 @@ function updateNewWordProgress(card, isCorrect) {
     (cardStats.wrong || 0) > (cardStats.priorityWrongForgiven || 0) ||
     (cardStats.lapses || 0) > (cardStats.priorityLapsesForgiven || 0);
 
-  const previouslyRecovered =
-    (cardStats.priorityWrongForgiven || 0) > 0 ||
-    (cardStats.priorityLapsesForgiven || 0) > 0;
-
-  const reachedRecovery =
-    pendingHistoricalErrors &&
+  const reachedRecovery = pendingHistoricalErrors &&
     cardStats.newWordsCorrectStreak >= NEW_WORD_RECOVERY_STREAK;
-
   if (reachedRecovery) {
-    // Perdoa os erros somente para o cálculo da prioridade.
     cardStats.priorityWrongForgiven = cardStats.wrong || 0;
     cardStats.priorityLapsesForgiven = cardStats.lapses || 0;
   }
 
-  // Se houve erro nesta sessão, cinco acertos seguidos bastam para
-  // sair da repetição intensiva e iniciar o atraso de uma palavra nova.
-  // Um novo erro cancela o atraso e zera a sequência em updateCardStats.
-  if (progress.hadWrongAnswer) {
-    if (progress.awaitingConfirmation) {
-      progress.awaitingConfirmation = false;
-      progress.confirmed = true;
-      progress.delayRounds = 0;
-    } else if (
-      !progress.confirmed &&
-      cardStats.newWordsCorrectStreak >= NEW_WORD_RETRY_DELAY_STREAK
-    ) {
-      progress.awaitingConfirmation = true;
-      progress.confirmed = false;
-      progress.delayRounds = NEW_WORD_FIRST_TRY_DELAY;
-    }
-    return;
-  }
-
-  if (reachedRecovery || (previouslyRecovered && !pendingHistoricalErrors)) {
-    // Palavra recuperada: volta depois de 15 rodadas.
-    progress.awaitingConfirmation = true;
-    progress.confirmed = false;
-    progress.delayRounds = NEW_WORD_FIRST_TRY_DELAY;
-    return;
-  }
-
-  if (
-    progress.attempts === 1 &&
-    !progress.hadWrongAnswer
-  ) {
-    // Acertou de primeira nesta sessão:
-    // aguarda 15 rodadas, independentemente
-    // dos erros registrados no passado.
-    progress.awaitingConfirmation = true;
-    progress.confirmed = false;
-    progress.delayRounds = NEW_WORD_FIRST_TRY_DELAY;
-    return;
-  }
-
+  // Uma confirmação tem precedência sobre qualquer recuperação histórica.
   if (progress.awaitingConfirmation) {
-    // Mantém a confirmação definitiva das palavras comuns.
     progress.awaitingConfirmation = false;
     progress.confirmed = true;
     progress.delayRounds = 0;
+    return;
+  }
+  if (progress.confirmed) return;
+
+  if ((!progress.hadWrongAnswer && progress.attempts === 1) ||
+      (progress.hadWrongAnswer && cardStats.newWordsCorrectStreak >= NEW_WORD_RETRY_DELAY_STREAK)) {
+    progress.awaitingConfirmation = true;
+    progress.confirmed = false;
+    progress.delayRounds = NEW_WORD_FIRST_TRY_DELAY;
   }
 }
 
@@ -1389,6 +1469,7 @@ function playPronunciationExample(event) {
 function backToSetup() {
   stopStudyTimer();
   isWrongReviewMode = false;
+  isDailyReviewMode = false;
   resetHeldNewWordsSession();
   showScreen(setupScreen);
 
@@ -1398,6 +1479,13 @@ function backToSetup() {
 }
 
 function repeatSession() {
+  if (isDailyReviewMode) { backToSetup(); startDailyReviewSession(); return; }
+  if (isWrongReviewMode) {
+    const pending = baseSessionCards.filter(card => hasRecentErrors(getExistingCardStats(card.id)));
+    if (!pending.length) { backToSetup(); setupMessage.textContent = "Nenhum erro recente restante nesta seleção."; return; }
+    beginStudySession(pending);
+    return;
+  }
   if (baseSessionCards.length === 0) {
     backToSetup();
     return;
@@ -1861,14 +1949,40 @@ function getAvailableNounForms(card) {
   return forms;
 }
 
-function chooseRandomNounForm(card) {
-  const forms = getAvailableNounForms(card);
-
-  if (forms.length === 0) {
-    return null;
+// Peso por forma gramatical, não pelo ID inteiro. Uma pequena
+// regularização mantém todas as formas elegíveis no sorteio.
+function getGrammarFormWeight(card, prefix, form) {
+  const formStats = getExistingCardStats(card.id)?.forms?.[`${prefix}:${form}`];
+  const recent = getRecentCardResults(formStats, true);
+  let total = recent.total;
+  let wrong = recent.wrong;
+  // Dados legados não têm sequência completa: usa a taxa histórica
+  // apenas como estimativa de dificuldade até completar a janela real.
+  if (formStats && recent.pendingLegacy && total < RECENT_RESULTS_LIMIT) {
+    const historicalTotal = (Number(formStats.correct) || 0) + (Number(formStats.wrong) || 0);
+    if (historicalTotal > total) {
+      const extra = Math.min(RECENT_RESULTS_LIMIT - total, historicalTotal - total);
+      const historicalRemainingWrong = Math.max(0, (Number(formStats.wrong) || 0) - wrong);
+      wrong += extra * Math.min(1, historicalRemainingWrong / (historicalTotal - total));
+      total += extra;
+    }
   }
+  return 1 + 4 * (wrong + 1) / (total + 2);
+}
 
-  return forms[Math.floor(Math.random() * forms.length)];
+function chooseWeightedGrammarForm(card, prefix, forms) {
+  if (forms.length === 0) return null;
+  const weights = forms.map(form => getGrammarFormWeight(card, prefix, form));
+  let draw = Math.random() * weights.reduce((sum, weight) => sum + weight, 0);
+  for (let i = 0; i < forms.length; i++) {
+    draw -= weights[i];
+    if (draw < 0) return forms[i];
+  }
+  return forms[forms.length - 1];
+}
+
+function chooseRandomNounForm(card) {
+  return chooseWeightedGrammarForm(card, "noun", getAvailableNounForms(card));
 }
 
 function isVerb(card) {
@@ -1902,13 +2016,7 @@ function getAvailableVerbForms(card) {
 }
 
 function chooseRandomVerbForm(card) {
-  const forms = getAvailableVerbForms(card);
-
-  if (forms.length === 0) {
-    return null;
-  }
-
-  return forms[Math.floor(Math.random() * forms.length)];
+  return chooseWeightedGrammarForm(card, "verb", getAvailableVerbForms(card));
 }
 
 function createStudyOccurrence(card) {
@@ -1920,8 +2028,8 @@ function createStudyOccurrence(card) {
     directionSelect.value === "sv-pt" ||
     directionSelect.value === "pt-sv";
 
-  // No modo "Novas palavras", sempre usar a forma básica
-  if (isProgressiveStudyMode()) {
+  // Modos progressivos e revisão diária: forma básica por ID.
+  if (isProgressiveStudyMode() || isDailyReviewMode) {
     if (isNounWithGender(card)) {
       occurrence._nounForm = "singularIndefinite";
     }
@@ -1933,7 +2041,7 @@ function createStudyOccurrence(card) {
     return occurrence;
   }
 
-  // Nos outros modos, mantém o comportamento atual
+  // No estudo geral textual, sorteia formas com prioridade para as mais erradas.
   if (isTextDirection && isNounWithGender(card)) {
     occurrence._nounForm = chooseRandomNounForm(card);
   }
@@ -2223,7 +2331,7 @@ function registerCurrentAnswer(isCorrect) {
     isCorrect
   });
 
-  updateCardStats(currentCard, isCorrect);
+  updateCardStats(currentCard, isCorrect, null, null, isDailyReviewMode);
 
   if (!isProgressiveStudyMode()) {
     if (wasUnseen) {
@@ -2233,7 +2341,7 @@ function registerCurrentAnswer(isCorrect) {
     }
   }
 
-  if (!isCorrect) {
+  if (!isCorrect && !isDailyReviewMode) {
     scheduleImmediateRetry(currentCard);
     preloadAudioForCard(currentCard);
   }
@@ -2322,7 +2430,7 @@ function getRecentAccuracy() {
 }
 
 function canIntroduceUnseenCard() {
-  if (isProgressiveStudyMode()) {
+  if (isProgressiveStudyMode() || isDailyReviewMode) {
     return false;
   }
 
@@ -2396,6 +2504,7 @@ function goToNextCard() {
   currentIndex++;
 
   if (currentIndex >= cards.length) {
+    if (isDailyReviewMode) { showSummary(); return; }
     currentIndex = 0;
 
     if (isProgressiveStudyMode()) {
@@ -2508,7 +2617,8 @@ function updateSummaryTexts(mode) {
   const isEnEtt = mode === "enett";
   const isConjugation = mode === "conjugation";
 
-  summaryTitle.textContent = isEnEtt
+  repeatSessionButton.classList.toggle("hidden", mode === "study" && isDailyReviewMode);
+  summaryTitle.textContent = mode === "study" && isDailyReviewMode ? "Resumo — Revisão Diária" : isEnEtt
     ? "Resumo — En/Ett"
     : isConjugation ? "Resumo — Desafio dos Verbos" : "Resumo da sessão";
 
@@ -3600,7 +3710,7 @@ function getCardsForWordsView() {
   return filteredCards.filter((card) => {
     const cardStats = getExistingCardStats(card.id);
 
-    return cardStats && (cardStats.wrong || 0) > 0;
+    return hasRecentErrors(cardStats);
   });
 }
 
@@ -3612,7 +3722,7 @@ function updateWordsScreenText(cardCount) {
   if (wordsViewMode === "wrong") {
     wordsScreenTitle.textContent = "Revisar erros";
     wordsScreenDescription.textContent =
-      "Lista das palavras com erro salvo, respeitando os filtros escolhidos na configuração.";
+      "Palavras com erros nas últimas 10 respostas por ID, respeitando os filtros. Erros antigos sem sequência conhecida são mantidos provisoriamente até completar a janela.";
     wordsCount.textContent =
       cardCount === 1 ?
       "1 palavra com erro" :
@@ -3746,12 +3856,16 @@ function sortCardsByErrors(cardList, getTieText = getWordSortText) {
     const aStats = getExistingCardStats(a.id) || {};
     const bStats = getExistingCardStats(b.id) || {};
 
-    const wrongDifference = (bStats.wrong || 0) - (aStats.wrong || 0);
+    const recentA = getRecentCardResults(aStats);
+    const recentB = getRecentCardResults(bStats);
+    const wrongDifference = recentB.wrong - recentA.wrong;
     if (wrongDifference !== 0) return wrongDifference;
 
     const rateDifference = getWrongRate(bStats) - getWrongRate(aStats);
     if (rateDifference !== 0) return rateDifference;
 
+    const legacyDifference = Number(recentB.pendingLegacy) - Number(recentA.pendingLegacy);
+    if (legacyDifference) return legacyDifference;
     return getTieText(a).localeCompare(getTieText(b), "sv-SE");
   });
 }
@@ -3770,25 +3884,20 @@ function sortCardsForWordsView(cardList) {
 }
 
 function getWrongRate(cardStats) {
-  const correct = cardStats.correct || 0;
-  const wrong = cardStats.wrong || 0;
-  const total = correct + wrong;
+  const recent = getRecentCardResults(cardStats);
+  return recent.total ? recent.wrong / recent.total : 0;
+}
 
-  if (total === 0) {
-    return 0;
-  }
-
-  return wrong / total;
+function formatRecentResults(recent) {
+  const rate = recent.total ? Math.round(recent.wrong / recent.total * 100) : 0;
+  const text = recent.total
+    ? `${recent.wrong} erro(s) · ${recent.correct} acerto(s) · ${rate}% de erro (${recent.total}/10 respostas conhecidas)`
+    : "Sem sequência recente registrada";
+  return text + (recent.pendingLegacy ? " · erro anterior pendente" : "");
 }
 
 function getWordStatsSummary(card) {
-  const cardStats = getExistingCardStats(card.id) || {};
-  const correct = cardStats.correct || 0;
-  const wrong = cardStats.wrong || 0;
-  const total = correct + wrong;
-  const wrongRate = total === 0 ? 0 : Math.round((wrong / total) * 100);
-
-  return `${wrong} erro${wrong === 1 ? "" : "s"} · ${correct} acerto${correct === 1 ? "" : "s"} · ${wrongRate}% de erro`;
+  return formatRecentResults(getRecentCardResults(getExistingCardStats(card.id)));
 }
 
 function createWordItem(card) {
@@ -3831,33 +3940,7 @@ function createWordDetails(card) {
     details.appendChild(grammarDetails);
   }
 
-  // Erros anteriores ao registro por forma,
-  // ou registrados em modos sem forma específica.
-  if (wordsViewMode === "wrong") {
-    const cardStats = getExistingCardStats(card.id) || {};
 
-    const identifiedErrors = Object.values(
-      cardStats.forms || {}
-    ).reduce(
-      (total, form) => total + (Number(form?.wrong) || 0),
-      0
-    );
-
-    const unidentifiedErrors = Math.max(
-      0,
-      (Number(cardStats.wrong) || 0) - identifiedErrors
-    );
-
-    if (unidentifiedErrors > 0) {
-      const note = document.createElement("p");
-      note.className = "word-meta";
-
-      note.textContent =
-        `${unidentifiedErrors} erro${unidentifiedErrors === 1 ? "" : "s"} sem forma identificada (histórico antigo ou modo sem forma específica).`;
-
-      details.appendChild(note);
-    }
-  }
 
   const hasAudio = Boolean(card.media?.audio?.src);
 
@@ -4013,14 +4096,10 @@ function createWordGrammarDetails(card) {
         const formStats =
           getExistingCardStats(card.id)?.forms?.[formKey] || {};
 
-        const wrong = Number(formStats.wrong) || 0;
-        const correct = Number(formStats.correct) || 0;
+        const recent = getRecentCardResults(formStats, true);
+        counter.textContent = formatRecentResults(recent);
 
-        counter.textContent = wrong + correct > 0
-          ? `${wrong} erro${wrong === 1 ? "" : "s"} · ${correct} acerto${correct === 1 ? "" : "s"}`
-          : "Sem respostas registradas nesta forma";
-
-        if (wrong > 0) {
+        if (recent.wrong > 0 || recent.pendingLegacy) {
           counter.classList.add("has-errors");
         }
       } else if (row.label === "Imperativo") {
@@ -10011,6 +10090,7 @@ function resetStats() {
   sessionAnswers = [];
 
   setupMessage.textContent = `Progresso zerado para ${filteredCards.length} palavra(s) dos filtros atuais. As demais palavras foram mantidas.`;
+  updateDailyReviewUI();
 }
 
 const audioPreloadCache = new Map();
@@ -10068,7 +10148,8 @@ showSwedishFromAudioButton.addEventListener("click", (event) => {
 
 themeToggleButton.addEventListener("click", toggleTheme);
 
-directionSelect.addEventListener("change", updateModeUI);
+directionSelect.addEventListener("change", () => { updateModeUI(); updateDailyReviewUI(); });
+dailyReviewButton.addEventListener("click", startDailyReviewSession);
 answerModeSelect.addEventListener("change", updateModeUI);
 
 startSessionButton.addEventListener("click", startSession);
@@ -10228,3 +10309,5 @@ updateNewWordsModeUI();
 updateHeldNewWordsUI();
 
 loadCards();
+window.addEventListener("focus", updateDailyReviewUI);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) updateDailyReviewUI(); });
