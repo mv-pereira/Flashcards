@@ -192,7 +192,6 @@ const sourceTitleFilterGroup = document.querySelector("#sourceTitleFilterGroup")
 
 const startSessionButton = document.querySelector("#startSessionButton");
 const dailyReviewButton = document.querySelector("#dailyReviewButton");
-const dailyReviewInfo = document.querySelector("#dailyReviewInfo");
 const backToSetupButton = document.querySelector("#backToSetupButton");
 const setupMessage = document.querySelector("#setupMessage");
 
@@ -615,8 +614,9 @@ function updateDailyReviewUI() {
   const due = getDailyReviewCards();
   const eligible = getCardsAvailableForDirection(due);
   dailyReviewButton.disabled = eligible.length === 0;
-  dailyReviewInfo.textContent = eligible.length === due.length
-    ? `${due.length} palavra(s) para revisar hoje · todos os capítulos e temas`
+  dailyReviewButton.textContent = `Revisão Diária (${eligible.length})`;
+  dailyReviewButton.title = eligible.length === due.length
+    ? ""
     : `${eligible.length} de ${due.length} palavra(s) para revisar hoje têm áudio. Troque a direção para revisar as demais.`;
 }
 
