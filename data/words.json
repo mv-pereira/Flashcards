@@ -108,7 +108,7 @@
     "active": true,
     "term": {
       "swedish": "en/ett",
-      "portuguese": "um/uma"
+      "portuguese": "um"
     },
     "grammar": {
       "type": "numeral",
@@ -140,7 +140,7 @@
     "active": true,
     "term": {
       "swedish": "två",
-      "portuguese": "dois/duas"
+      "portuguese": "dois"
     },
     "grammar": {
       "type": "numeral",
@@ -1210,7 +1210,7 @@
     "active": true,
     "term": {
       "swedish": "tack",
-      "portuguese": "obrigado/obrigada"
+      "portuguese": "obrigado"
     },
     "grammar": {
       "type": "expressão",
@@ -1242,7 +1242,7 @@
     "active": true,
     "term": {
       "swedish": "Ja, tack",
-      "portuguese": "Sim, obrigado/obrigada"
+      "portuguese": "Sim, obrigado"
     },
     "grammar": {
       "type": "expressão",
@@ -1274,7 +1274,7 @@
     "active": true,
     "term": {
       "swedish": "Nej, tack",
-      "portuguese": "Não, obrigado/obrigada"
+      "portuguese": "Não, obrigado"
     },
     "grammar": {
       "type": "expressão",
@@ -1434,7 +1434,7 @@
     "active": true,
     "term": {
       "swedish": "Det är bra/fint, tack.",
-      "portuguese": "Estou bem, obrigado/obrigada."
+      "portuguese": "Estou bem, obrigado."
     },
     "grammar": {
       "type": "expressão",
@@ -1562,7 +1562,7 @@
     "active": true,
     "term": {
       "swedish": "Jag är trött.",
-      "portuguese": "Estou cansado/cansada."
+      "portuguese": "Estou cansado."
     },
     "grammar": {
       "type": "expressão",
@@ -1594,7 +1594,7 @@
     "active": true,
     "term": {
       "swedish": "Jag är stressad.",
-      "portuguese": "Estou estressado/estressada."
+      "portuguese": "Estou estressado."
     },
     "grammar": {
       "type": "expressão",
@@ -1626,7 +1626,7 @@
     "active": true,
     "term": {
       "swedish": "Jag är förkyld.",
-      "portuguese": "Estou resfriado/resfriada."
+      "portuguese": "Estou resfriado."
     },
     "grammar": {
       "type": "expressão",
@@ -1978,7 +1978,7 @@
     "active": true,
     "term": {
       "swedish": "hen",
-      "portuguese": "ele/ela"
+      "portuguese": "ele"
     },
     "grammar": {
       "type": "pronome",
@@ -2010,7 +2010,7 @@
     "active": true,
     "term": {
       "swedish": "den",
-      "portuguese": "ele/ela/isso"
+      "portuguese": "ele/isso"
     },
     "grammar": {
       "type": "pronome",
@@ -2042,7 +2042,7 @@
     "active": true,
     "term": {
       "swedish": "det",
-      "portuguese": "ele/ela/isso"
+      "portuguese": "ele/isso"
     },
     "grammar": {
       "type": "pronome",
@@ -2170,7 +2170,7 @@
     "active": true,
     "term": {
       "swedish": "de",
-      "portuguese": "eles/elas"
+      "portuguese": "eles"
     },
     "grammar": {
       "type": "pronome",
@@ -2202,7 +2202,7 @@
     "active": true,
     "term": {
       "swedish": "singel",
-      "portuguese": "solteiro/solteira"
+      "portuguese": "solteiro"
     },
     "grammar": {
       "type": "adjetivo",
@@ -2234,7 +2234,7 @@
     "active": true,
     "term": {
       "swedish": "sambo",
-      "portuguese": "companheiro/companheira que mora junto",
+      "portuguese": "companheiro que mora junto",
       "portuguesePlural": "companheiros",
       "portugueseGender": "masculine"
     },
@@ -2268,7 +2268,7 @@
     "active": true,
     "term": {
       "swedish": "gift",
-      "portuguese": "casado/casada"
+      "portuguese": "casado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -2300,7 +2300,7 @@
     "active": true,
     "term": {
       "swedish": "skild",
-      "portuguese": "divorciado/divorciada"
+      "portuguese": "divorciado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -2332,7 +2332,7 @@
     "active": true,
     "term": {
       "swedish": "separerad",
-      "portuguese": "separado/separada"
+      "portuguese": "separado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -2966,7 +2966,7 @@
     "active": true,
     "term": {
       "swedish": "student",
-      "portuguese": "estudante / estudante",
+      "portuguese": "estudante",
       "portuguesePlural": "estudantes",
       "portugueseGender": "masculine"
     },
@@ -3000,7 +3000,7 @@
     "active": true,
     "term": {
       "swedish": "lärare",
-      "portuguese": "professor / professora",
+      "portuguese": "professor",
       "portuguesePlural": "professores",
       "portugueseGender": "masculine"
     },
@@ -3098,7 +3098,7 @@
     "active": true,
     "term": {
       "swedish": "polska",
-      "portuguese": "polonês / polonesa",
+      "portuguese": "polonês",
       "portuguesePlural": "poloneses",
       "portugueseGender": "masculine"
     },
@@ -3361,7 +3361,7 @@
     "active": true,
     "term": {
       "swedish": "svensk",
-      "portuguese": "sueco/sueca"
+      "portuguese": "sueco"
     },
     "grammar": {
       "type": "adjetivo",
@@ -3944,7 +3944,7 @@
     "active": true,
     "term": {
       "swedish": "sista",
-      "portuguese": "último/última"
+      "portuguese": "último"
     },
     "grammar": {
       "type": "advérbio",
@@ -4046,7 +4046,7 @@
     "active": true,
     "term": {
       "swedish": "tung",
-      "portuguese": "pesado/pesada"
+      "portuguese": "pesado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -4114,7 +4114,7 @@
     "active": true,
     "term": {
       "swedish": "stulen",
-      "portuguese": "roubado/roubada"
+      "portuguese": "roubado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -4318,7 +4318,7 @@
     "active": true,
     "term": {
       "swedish": "några",
-      "portuguese": "alguns/algumas"
+      "portuguese": "alguns"
     },
     "grammar": {
       "type": "adjetivo",
@@ -4352,7 +4352,7 @@
     "active": true,
     "term": {
       "swedish": "kort",
-      "portuguese": "curto/curta"
+      "portuguese": "curto"
     },
     "grammar": {
       "type": "adjetivo",
@@ -6803,7 +6803,7 @@
     "active": true,
     "term": {
       "swedish": "syskon",
-      "portuguese": "irmão ou uma irmã",
+      "portuguese": "irmão",
       "portuguesePlural": "irmãos",
       "portugueseGender": "masculine"
     },
@@ -7235,7 +7235,7 @@
     "active": true,
     "term": {
       "swedish": "barnbarn",
-      "portuguese": "neto; neta",
+      "portuguese": "neto",
       "portuguesePlural": "netos",
       "portugueseGender": "masculine"
     },
@@ -7271,7 +7271,7 @@
     "active": true,
     "term": {
       "swedish": "kusin",
-      "portuguese": "primo; prima",
+      "portuguese": "primo",
       "portuguesePlural": "primos",
       "portugueseGender": "masculine"
     },
@@ -7723,7 +7723,7 @@
     "active": true,
     "term": {
       "swedish": "ingen",
-      "portuguese": "nenhum; nenhuma"
+      "portuguese": "nenhum"
     },
     "grammar": {
       "type": "pronome",
@@ -10675,7 +10675,7 @@
     "active": true,
     "term": {
       "swedish": "den här",
-      "portuguese": "este/esta aqui"
+      "portuguese": "este aqui"
     },
     "grammar": {
       "type": "pronome",
@@ -10707,7 +10707,7 @@
     "active": true,
     "term": {
       "swedish": "det där",
-      "portuguese": "isso/esse/essa ali"
+      "portuguese": "isso/esse ali"
     },
     "grammar": {
       "type": "pronome",
@@ -14281,7 +14281,7 @@
     "active": true,
     "term": {
       "swedish": "kompis",
-      "portuguese": "amigo/amiga",
+      "portuguese": "amigo",
       "portuguesePlural": "amigos",
       "portugueseGender": "masculine"
     },
@@ -15505,7 +15505,7 @@
     "active": true,
     "term": {
       "swedish": "min kompis är fotograf",
-      "portuguese": "meu/minha amigo/amiga é fotógrafo/fotógrafa"
+      "portuguese": "meu amigo é fotógrafo"
     },
     "grammar": {
       "type": "expressão",
@@ -15976,7 +15976,7 @@
     "active": true,
     "term": {
       "swedish": "många",
-      "portuguese": "muitos / muitas"
+      "portuguese": "muitos"
     },
     "grammar": {
       "type": "pronome",
@@ -16336,7 +16336,7 @@
     "active": true,
     "term": {
       "swedish": "nästa",
-      "portuguese": "próximo / próxima"
+      "portuguese": "próximo"
     },
     "grammar": {
       "type": "adjetivo",
@@ -16608,7 +16608,7 @@
     "active": true,
     "term": {
       "swedish": "roligt",
-      "portuguese": "divertido / divertido(a)"
+      "portuguese": "divertido"
     },
     "grammar": {
       "type": "adjetivo",
@@ -16777,7 +16777,7 @@
     "active": true,
     "term": {
       "swedish": "favorit",
-      "portuguese": "favorito / favorita",
+      "portuguese": "favorito",
       "portuguesePlural": "favoritos",
       "portugueseGender": "masculine"
     },
@@ -18506,7 +18506,7 @@
     "active": true,
     "term": {
       "swedish": "på",
-      "portuguese": "em / no / na"
+      "portuguese": "em / no"
     },
     "grammar": {
       "type": "outros",
@@ -20230,7 +20230,7 @@
     "active": true,
     "term": {
       "swedish": "deras möte",
-      "portuguese": "a reunião deles / delas"
+      "portuguese": "a reunião deles"
     },
     "grammar": {
       "type": "expressão",
@@ -20646,7 +20646,7 @@
     "active": true,
     "term": {
       "swedish": "hens",
-      "portuguese": "dele / dela (neutro)"
+      "portuguese": "dele (neutro)"
     },
     "grammar": {
       "type": "pronome",
@@ -20710,7 +20710,7 @@
     "active": true,
     "term": {
       "swedish": "ens",
-      "portuguese": "seu / sua (de alguém em geral)"
+      "portuguese": "seu (de alguém em geral)"
     },
     "grammar": {
       "type": "pronome",
@@ -20934,7 +20934,7 @@
     "active": true,
     "term": {
       "swedish": "första",
-      "portuguese": "primeiro / primeira"
+      "portuguese": "primeiro"
     },
     "grammar": {
       "type": "numeral",
@@ -20966,7 +20966,7 @@
     "active": true,
     "term": {
       "swedish": "andra",
-      "portuguese": "segundo / segunda"
+      "portuguese": "segundo"
     },
     "grammar": {
       "type": "numeral",
@@ -20998,7 +20998,7 @@
     "active": true,
     "term": {
       "swedish": "tredje",
-      "portuguese": "terceiro / terceira"
+      "portuguese": "terceiro"
     },
     "grammar": {
       "type": "numeral",
@@ -21030,7 +21030,7 @@
     "active": true,
     "term": {
       "swedish": "fjärde",
-      "portuguese": "quarto / quarta"
+      "portuguese": "quarto"
     },
     "grammar": {
       "type": "numeral",
@@ -21062,7 +21062,7 @@
     "active": true,
     "term": {
       "swedish": "femte",
-      "portuguese": "quinto / quinta"
+      "portuguese": "quinto"
     },
     "grammar": {
       "type": "numeral",
@@ -21094,7 +21094,7 @@
     "active": true,
     "term": {
       "swedish": "sjätte",
-      "portuguese": "sexto / sexta"
+      "portuguese": "sexto"
     },
     "grammar": {
       "type": "numeral",
@@ -21126,7 +21126,7 @@
     "active": true,
     "term": {
       "swedish": "sjunde",
-      "portuguese": "sétimo / sétima"
+      "portuguese": "sétimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21158,7 +21158,7 @@
     "active": true,
     "term": {
       "swedish": "åttonde",
-      "portuguese": "oitavo / oitava"
+      "portuguese": "oitavo"
     },
     "grammar": {
       "type": "numeral",
@@ -21190,7 +21190,7 @@
     "active": true,
     "term": {
       "swedish": "nionde",
-      "portuguese": "nono / nona"
+      "portuguese": "nono"
     },
     "grammar": {
       "type": "numeral",
@@ -21222,7 +21222,7 @@
     "active": true,
     "term": {
       "swedish": "tionde",
-      "portuguese": "décimo / décima"
+      "portuguese": "décimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21254,7 +21254,7 @@
     "active": true,
     "term": {
       "swedish": "elfte",
-      "portuguese": "décimo primeiro / décima primeira"
+      "portuguese": "décimo primeiro"
     },
     "grammar": {
       "type": "numeral",
@@ -21286,7 +21286,7 @@
     "active": true,
     "term": {
       "swedish": "tolfte",
-      "portuguese": "décimo segundo / décima segunda"
+      "portuguese": "décimo segundo"
     },
     "grammar": {
       "type": "numeral",
@@ -21318,7 +21318,7 @@
     "active": true,
     "term": {
       "swedish": "trettonde",
-      "portuguese": "décimo terceiro / décima terceira"
+      "portuguese": "décimo terceiro"
     },
     "grammar": {
       "type": "numeral",
@@ -21350,7 +21350,7 @@
     "active": true,
     "term": {
       "swedish": "fjortonde",
-      "portuguese": "décimo quarto / décima quarta"
+      "portuguese": "décimo quarto"
     },
     "grammar": {
       "type": "numeral",
@@ -21382,7 +21382,7 @@
     "active": true,
     "term": {
       "swedish": "femtonde",
-      "portuguese": "décimo quinto / décima quinta"
+      "portuguese": "décimo quinto"
     },
     "grammar": {
       "type": "numeral",
@@ -21414,7 +21414,7 @@
     "active": true,
     "term": {
       "swedish": "sextonde",
-      "portuguese": "décimo sexto / décima sexta"
+      "portuguese": "décimo sexto"
     },
     "grammar": {
       "type": "numeral",
@@ -21446,7 +21446,7 @@
     "active": true,
     "term": {
       "swedish": "sjuttonde",
-      "portuguese": "décimo sétimo / décima sétima"
+      "portuguese": "décimo sétimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21478,7 +21478,7 @@
     "active": true,
     "term": {
       "swedish": "artonde",
-      "portuguese": "décimo oitavo / décima oitava"
+      "portuguese": "décimo oitavo"
     },
     "grammar": {
       "type": "numeral",
@@ -21510,7 +21510,7 @@
     "active": true,
     "term": {
       "swedish": "nittonde",
-      "portuguese": "décimo nono / décima nona"
+      "portuguese": "décimo nono"
     },
     "grammar": {
       "type": "numeral",
@@ -21542,7 +21542,7 @@
     "active": true,
     "term": {
       "swedish": "tjugonde",
-      "portuguese": "vigésimo / vigésima"
+      "portuguese": "vigésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21574,7 +21574,7 @@
     "active": true,
     "term": {
       "swedish": "tjugoförsta",
-      "portuguese": "vigésimo primeiro / vigésima primeira"
+      "portuguese": "vigésimo primeiro"
     },
     "grammar": {
       "type": "numeral",
@@ -21606,7 +21606,7 @@
     "active": true,
     "term": {
       "swedish": "trettionde",
-      "portuguese": "trigésimo / trigésima"
+      "portuguese": "trigésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21638,7 +21638,7 @@
     "active": true,
     "term": {
       "swedish": "trettioförsta",
-      "portuguese": "trigésimo primeiro / trigésima primeira"
+      "portuguese": "trigésimo primeiro"
     },
     "grammar": {
       "type": "numeral",
@@ -21670,7 +21670,7 @@
     "active": true,
     "term": {
       "swedish": "fyrtionde",
-      "portuguese": "quadragésimo / quadragésima"
+      "portuguese": "quadragésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21702,7 +21702,7 @@
     "active": true,
     "term": {
       "swedish": "femtionde",
-      "portuguese": "quinquagésimo / quinquagésima"
+      "portuguese": "quinquagésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21734,7 +21734,7 @@
     "active": true,
     "term": {
       "swedish": "sextionde",
-      "portuguese": "sexagésimo / sexagésima"
+      "portuguese": "sexagésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21766,7 +21766,7 @@
     "active": true,
     "term": {
       "swedish": "sjuttionde",
-      "portuguese": "septuagésimo / septuagésima"
+      "portuguese": "septuagésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21798,7 +21798,7 @@
     "active": true,
     "term": {
       "swedish": "åttionde",
-      "portuguese": "octogésimo / octogésima"
+      "portuguese": "octogésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21830,7 +21830,7 @@
     "active": true,
     "term": {
       "swedish": "nittionde",
-      "portuguese": "nonagésimo / nonagésima"
+      "portuguese": "nonagésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -21862,7 +21862,7 @@
     "active": true,
     "term": {
       "swedish": "hundrade",
-      "portuguese": "centésimo / centésima"
+      "portuguese": "centésimo"
     },
     "grammar": {
       "type": "numeral",
@@ -22630,7 +22630,7 @@
     "active": true,
     "term": {
       "swedish": "Du ser lite trött ut. Hur är det?",
-      "portuguese": "Você parece um pouco cansado/cansada. Como estão as coisas?"
+      "portuguese": "Você parece um pouco cansado. Como estão as coisas?"
     },
     "grammar": {
       "type": "expressão",
@@ -23917,7 +23917,7 @@
     "active": true,
     "term": {
       "swedish": "Har du sett den?",
-      "portuguese": "Você viu? / Você já viu esse/essa?"
+      "portuguese": "Você viu? / Você já viu esse?"
     },
     "grammar": {
       "type": "expressão",
@@ -24513,7 +24513,7 @@
     "active": true,
     "term": {
       "swedish": "Jag längtar till våren.",
-      "portuguese": "Estou ansioso/ansiosa pela primavera."
+      "portuguese": "Estou ansioso pela primavera."
     },
     "grammar": {
       "type": "expressão",
@@ -24710,7 +24710,7 @@
     "active": true,
     "term": {
       "swedish": "mörk",
-      "portuguese": "escuro / escura"
+      "portuguese": "escuro"
     },
     "grammar": {
       "type": "adjetivo",
@@ -25434,7 +25434,7 @@
     "active": true,
     "term": {
       "swedish": "dem",
-      "portuguese": "eles / elas (objeto)"
+      "portuguese": "eles (objeto)"
     },
     "grammar": {
       "type": "pronome",
@@ -28257,7 +28257,7 @@
     "active": true,
     "term": {
       "swedish": "Finns det några andra ...?",
-      "portuguese": "Há outros / outras ...?"
+      "portuguese": "Há outros ...?"
     },
     "grammar": {
       "type": "expressão",
@@ -28422,7 +28422,7 @@
     "active": true,
     "term": {
       "swedish": "annan",
-      "portuguese": "outro / outra"
+      "portuguese": "outro"
     },
     "grammar": {
       "type": "pronome",
@@ -28588,7 +28588,7 @@
     "active": true,
     "term": {
       "swedish": "någon",
-      "portuguese": "alguém / algum / alguma"
+      "portuguese": "alguém / algum"
     },
     "grammar": {
       "type": "pronome",
@@ -28620,7 +28620,7 @@
     "active": true,
     "term": {
       "swedish": "inget",
-      "portuguese": "nenhum / nenhuma (com palavra ett) / nada"
+      "portuguese": "nenhum (com palavra ett) / nada"
     },
     "grammar": {
       "type": "pronome",
@@ -28652,7 +28652,7 @@
     "active": true,
     "term": {
       "swedish": "inga",
-      "portuguese": "nenhum / nenhuma (plural)"
+      "portuguese": "nenhum (plural)"
     },
     "grammar": {
       "type": "pronome",
@@ -29138,7 +29138,7 @@
     "active": true,
     "term": {
       "swedish": "hel",
-      "portuguese": "inteiro / inteira / todo / toda"
+      "portuguese": "inteiro / todo"
     },
     "grammar": {
       "type": "adjetivo",
@@ -29170,7 +29170,7 @@
     "active": true,
     "term": {
       "swedish": "all",
-      "portuguese": "todo / toda / toda a quantidade"
+      "portuguese": "todo / toda a quantidade"
     },
     "grammar": {
       "type": "pronome",
@@ -29234,7 +29234,7 @@
     "active": true,
     "term": {
       "swedish": "alla",
-      "portuguese": "todos / todas"
+      "portuguese": "todos"
     },
     "grammar": {
       "type": "pronome",
@@ -30821,7 +30821,7 @@
     "active": true,
     "term": {
       "swedish": "rätt",
-      "portuguese": "correto / correta"
+      "portuguese": "correto"
     },
     "grammar": {
       "type": "adjetivo",
@@ -30853,7 +30853,7 @@
     "active": true,
     "term": {
       "swedish": "fel",
-      "portuguese": "errado / errada"
+      "portuguese": "errado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -30885,7 +30885,7 @@
     "active": true,
     "term": {
       "swedish": "molnig",
-      "portuguese": "nublado / nublada"
+      "portuguese": "nublado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43452,7 +43452,7 @@
     "active": true,
     "term": {
       "swedish": "dyrare",
-      "portuguese": "mais caro(a)"
+      "portuguese": "mais caro"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43486,7 +43486,7 @@
     "active": true,
     "term": {
       "swedish": "finare",
-      "portuguese": "mais bonito(a); mais elegante"
+      "portuguese": "mais bonito; mais elegante"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43554,7 +43554,7 @@
     "active": true,
     "term": {
       "swedish": "kortare",
-      "portuguese": "mais curto(a)"
+      "portuguese": "mais curto"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43588,7 +43588,7 @@
     "active": true,
     "term": {
       "swedish": "roligare",
-      "portuguese": "mais divertido(a); mais engraçado(a)"
+      "portuguese": "mais divertido; mais engraçado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43622,7 +43622,7 @@
     "active": true,
     "term": {
       "swedish": "oroligare",
-      "portuguese": "mais preocupado(a)"
+      "portuguese": "mais preocupado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43656,7 +43656,7 @@
     "active": true,
     "term": {
       "swedish": "långsammare",
-      "portuguese": "mais lento(a)"
+      "portuguese": "mais lento"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43724,7 +43724,7 @@
     "active": true,
     "term": {
       "swedish": "tröttare",
-      "portuguese": "mais cansado(a)"
+      "portuguese": "mais cansado"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43758,7 +43758,7 @@
     "active": true,
     "term": {
       "swedish": "billigare",
-      "portuguese": "mais barato(a)"
+      "portuguese": "mais barato"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43792,7 +43792,7 @@
     "active": true,
     "term": {
       "swedish": "fulare",
-      "portuguese": "mais feio(a)"
+      "portuguese": "mais feio"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43826,7 +43826,7 @@
     "active": true,
     "term": {
       "swedish": "kallare",
-      "portuguese": "mais frio(a)"
+      "portuguese": "mais frio"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43860,7 +43860,7 @@
     "active": true,
     "term": {
       "swedish": "längre",
-      "portuguese": "mais longo(a); por mais tempo"
+      "portuguese": "mais longo; por mais tempo"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43928,7 +43928,7 @@
     "active": true,
     "term": {
       "swedish": "lugnare",
-      "portuguese": "mais calmo(a)"
+      "portuguese": "mais calmo"
     },
     "grammar": {
       "type": "adjetivo",
@@ -43962,7 +43962,7 @@
     "active": true,
     "term": {
       "swedish": "snabbare",
-      "portuguese": "mais rápido(a)"
+      "portuguese": "mais rápido"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44030,7 +44030,7 @@
     "active": true,
     "term": {
       "swedish": "piggare",
-      "portuguese": "mais disposto(a); mais cheio(a) de energia"
+      "portuguese": "mais disposto; mais cheio de energia"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44098,7 +44098,7 @@
     "active": true,
     "term": {
       "swedish": "äldre",
-      "portuguese": "mais velho(a)"
+      "portuguese": "mais velho"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44200,7 +44200,7 @@
     "active": true,
     "term": {
       "swedish": "roligast",
-      "portuguese": "o(a) mais divertido(a)"
+      "portuguese": "o mais divertido"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44234,7 +44234,7 @@
     "active": true,
     "term": {
       "swedish": "finast",
-      "portuguese": "o(a) mais bonito(a)"
+      "portuguese": "o mais bonito"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44302,7 +44302,7 @@
     "active": true,
     "term": {
       "swedish": "minst",
-      "portuguese": "o(a) menor; a menor quantidade"
+      "portuguese": "o menor; a menor quantidade"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44370,7 +44370,7 @@
     "active": true,
     "term": {
       "swedish": "störst",
-      "portuguese": "o(a) maior"
+      "portuguese": "o maior"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44404,7 +44404,7 @@
     "active": true,
     "term": {
       "swedish": "längst",
-      "portuguese": "o(a) mais longo(a); mais distante"
+      "portuguese": "o mais longo; mais distante"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44438,7 +44438,7 @@
     "active": true,
     "term": {
       "swedish": "äldst",
-      "portuguese": "o(a) mais velho(a)"
+      "portuguese": "o mais velho"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44472,7 +44472,7 @@
     "active": true,
     "term": {
       "swedish": "yngst",
-      "portuguese": "o(a) mais jovem"
+      "portuguese": "o mais jovem"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44540,7 +44540,7 @@
     "active": true,
     "term": {
       "swedish": "enklast",
-      "portuguese": "o(a) mais simples; o(a) mais fácil"
+      "portuguese": "o mais simples; o mais fácil"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44574,7 +44574,7 @@
     "active": true,
     "term": {
       "swedish": "bäst",
-      "portuguese": "o(a) melhor"
+      "portuguese": "o melhor"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44608,7 +44608,7 @@
     "active": true,
     "term": {
       "swedish": "dålig",
-      "portuguese": "ruim; mau/má"
+      "portuguese": "ruim; mau"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44676,7 +44676,7 @@
     "active": true,
     "term": {
       "swedish": "sämst",
-      "portuguese": "o(a) pior"
+      "portuguese": "o pior"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44778,7 +44778,7 @@
     "active": true,
     "term": {
       "swedish": "få",
-      "portuguese": "poucos; poucas"
+      "portuguese": "poucos"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44880,7 +44880,7 @@
     "active": true,
     "term": {
       "swedish": "kortast",
-      "portuguese": "o(a) mais curto(a)"
+      "portuguese": "o mais curto"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44914,7 +44914,7 @@
     "active": true,
     "term": {
       "swedish": "kallast",
-      "portuguese": "o(a) mais frio(a)"
+      "portuguese": "o mais frio"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44948,7 +44948,7 @@
     "active": true,
     "term": {
       "swedish": "trevligast",
-      "portuguese": "o(a) mais simpático(a); mais agradável"
+      "portuguese": "o mais simpático; mais agradável"
     },
     "grammar": {
       "type": "adjetivo",
@@ -44982,7 +44982,7 @@
     "active": true,
     "term": {
       "swedish": "söt",
-      "portuguese": "fofo(a); bonito(a)"
+      "portuguese": "fofo; bonito"
     },
     "grammar": {
       "type": "adjetivo",
@@ -45050,7 +45050,7 @@
     "active": true,
     "term": {
       "swedish": "envis",
-      "portuguese": "teimoso(a)"
+      "portuguese": "teimoso"
     },
     "grammar": {
       "type": "adjetivo",
@@ -45118,7 +45118,7 @@
     "active": true,
     "term": {
       "swedish": "flitig",
-      "portuguese": "trabalhador(a); diligente"
+      "portuguese": "trabalhador; diligente"
     },
     "grammar": {
       "type": "adjetivo",
@@ -45152,7 +45152,7 @@
     "active": true,
     "term": {
       "swedish": "hal",
-      "portuguese": "escorregadio(a)"
+      "portuguese": "escorregadio"
     },
     "grammar": {
       "type": "adjetivo",
@@ -45186,7 +45186,7 @@
     "active": true,
     "term": {
       "swedish": "listig",
-      "portuguese": "astuto(a); esperto(a)"
+      "portuguese": "astuto; esperto"
     },
     "grammar": {
       "type": "adjetivo",
@@ -45220,7 +45220,7 @@
     "active": true,
     "term": {
       "swedish": "stolt",
-      "portuguese": "orgulhoso(a)"
+      "portuguese": "orgulhoso"
     },
     "grammar": {
       "type": "adjetivo",
@@ -46226,8 +46226,8 @@
     "active": true,
     "term": {
       "swedish": "anka",
-      "portuguese": "pato; pata",
-      "portuguesePlural": "patos; patas",
+      "portuguese": "pato",
+      "portuguesePlural": "patos",
       "portugueseGender": "masculine"
     },
     "grammar": {
@@ -47440,7 +47440,7 @@
     "active": true,
     "term": {
       "swedish": "Vad söt den är!",
-      "portuguese": "Que fofo(a)!"
+      "portuguese": "Que fofo!"
     },
     "grammar": {
       "type": "expressão",
@@ -47474,7 +47474,7 @@
     "active": true,
     "term": {
       "swedish": "En till.",
-      "portuguese": "Mais um(a); outro(a)."
+      "portuguese": "Mais um; outro."
     },
     "grammar": {
       "type": "expressão",
@@ -47848,7 +47848,7 @@
     "active": true,
     "term": {
       "swedish": "Kallare än ...",
-      "portuguese": "Mais frio(a) que ..."
+      "portuguese": "Mais frio que ..."
     },
     "grammar": {
       "type": "expressão",
@@ -47916,7 +47916,7 @@
     "active": true,
     "term": {
       "swedish": "Roligare än ...",
-      "portuguese": "Mais divertido(a) que ..."
+      "portuguese": "Mais divertido que ..."
     },
     "grammar": {
       "type": "expressão",
@@ -47984,7 +47984,7 @@
     "active": true,
     "term": {
       "swedish": "Vilken ... är billigast?",
-      "portuguese": "Qual ... é o(a) mais barato(a)?"
+      "portuguese": "Qual ... é o mais barato?"
     },
     "grammar": {
       "type": "expressão",
@@ -48018,7 +48018,7 @@
     "active": true,
     "term": {
       "swedish": "Vem är trevligast?",
-      "portuguese": "Quem é o(a) mais simpático(a)?"
+      "portuguese": "Quem é o mais simpático?"
     },
     "grammar": {
       "type": "expressão",
@@ -48120,7 +48120,7 @@
     "active": true,
     "term": {
       "swedish": "Hungrig som en varg",
-      "portuguese": "Faminto(a) como um lobo"
+      "portuguese": "Faminto como um lobo"
     },
     "grammar": {
       "type": "expressão",
@@ -48188,7 +48188,7 @@
     "active": true,
     "term": {
       "swedish": "Envis som en åsna",
-      "portuguese": "Teimoso(a) como um burro"
+      "portuguese": "Teimoso como um burro"
     },
     "grammar": {
       "type": "expressão",
@@ -48256,7 +48256,7 @@
     "active": true,
     "term": {
       "swedish": "Flitig som en myra",
-      "portuguese": "Trabalhador(a) como uma formiga"
+      "portuguese": "Trabalhador como uma formiga"
     },
     "grammar": {
       "type": "expressão",
@@ -48290,7 +48290,7 @@
     "active": true,
     "term": {
       "swedish": "Hal som en ål",
-      "portuguese": "Escorregadio(a) como uma enguia"
+      "portuguese": "Escorregadio como uma enguia"
     },
     "grammar": {
       "type": "expressão",
@@ -48324,7 +48324,7 @@
     "active": true,
     "term": {
       "swedish": "Listig som en räv",
-      "portuguese": "Astuto(a) como uma raposa"
+      "portuguese": "Astuto como uma raposa"
     },
     "grammar": {
       "type": "expressão",
@@ -48358,7 +48358,7 @@
     "active": true,
     "term": {
       "swedish": "Pigg som en mört",
-      "portuguese": "Disposto(a) como um peixe mört (expressão sueca)"
+      "portuguese": "Disposto como um peixe mört (expressão sueca)"
     },
     "grammar": {
       "type": "expressão",
@@ -48392,7 +48392,7 @@
     "active": true,
     "term": {
       "swedish": "Stolt som en tupp",
-      "portuguese": "Orgulhoso(a) como um galo"
+      "portuguese": "Orgulhoso como um galo"
     },
     "grammar": {
       "type": "expressão",
@@ -48426,7 +48426,7 @@
     "active": true,
     "term": {
       "swedish": "Tyst som en mus",
-      "portuguese": "Quieto(a) como um ratinho"
+      "portuguese": "Quieto como um ratinho"
     },
     "grammar": {
       "type": "expressão",
@@ -48596,7 +48596,7 @@
     "active": true,
     "term": {
       "swedish": "sin",
-      "portuguese": "seu; sua (do próprio sujeito, com substantivo en)"
+      "portuguese": "seu (do próprio sujeito, com substantivo en)"
     },
     "grammar": {
       "type": "pronome",
@@ -48630,7 +48630,7 @@
     "active": true,
     "term": {
       "swedish": "sitt",
-      "portuguese": "seu; sua (do próprio sujeito, com substantivo ett)"
+      "portuguese": "seu (do próprio sujeito, com substantivo ett)"
     },
     "grammar": {
       "type": "pronome",
@@ -48664,7 +48664,7 @@
     "active": true,
     "term": {
       "swedish": "sina",
-      "portuguese": "seus; suas (do próprio sujeito, com substantivo plural)"
+      "portuguese": "seus (do próprio sujeito, com substantivo plural)"
     },
     "grammar": {
       "type": "pronome",
@@ -48810,7 +48810,7 @@
     "active": true,
     "term": {
       "swedish": "jätteliten",
-      "portuguese": "minúsculo(a); muito pequeno(a)"
+      "portuguese": "minúsculo; muito pequeno"
     },
     "grammar": {
       "type": "adjetivo",
