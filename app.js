@@ -423,8 +423,14 @@ async function loadCards() {
       .filter((card) => card.active)
       .sort((a, b) => a.order - b.order);
 
-    buildExerciseVocabularyIndex();
+  } catch (error) {
+    console.error(error);
+    setupMessage.textContent = "Erro ao carregar os cards. Verifique data/words.json.";
+    return;
+  }
 
+  try {
+    buildExerciseVocabularyIndex();
     stats = loadStats();
 
     if (allCards.length === 0) {
@@ -436,8 +442,8 @@ async function loadCards() {
     updateModeUI();
     updateDailyReviewUI();
   } catch (error) {
-    console.error(error);
-    setupMessage.textContent = "Erro ao carregar os cards. Verifique data/words.json.";
+    console.error("Erro ao inicializar a interface:", error);
+    setupMessage.textContent = "Cards carregados, mas houve um erro ao inicializar a interface. Atualize a página.";
   }
 }
 
