@@ -1232,6 +1232,15 @@ html.dark-theme .comparison-feedback.wrong {
   font-weight: 700;
 }
 
+.wrong-review-message {
+  margin: -8px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
 .words-toolbar {
   display: flex;
   align-items: center;

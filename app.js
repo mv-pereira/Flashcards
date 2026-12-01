@@ -25,6 +25,11 @@ let writeComparisonDone = false;
 let stats = {};
 
 let isNewWordsMode = false;
+let isWrongReviewMode = false;
+
+function isProgressiveStudyMode() {
+  return isNewWordsMode || isWrongReviewMode;
+}
 let newWordsPool = [];
 let newWordsActiveCount = 1;
 let newWordsRoundResults = {};
@@ -38,6 +43,9 @@ let newWordsCardProgress = {};
 
 // Quantas rodadas uma palavra acertada de primeira ficará afastada
 const NEW_WORD_FIRST_TRY_DELAY = 15;
+// Após um erro, cinco acertos seguidos liberam o mesmo atraso inicial.
+const NEW_WORD_RETRY_DELAY_STREAK = 5;
+// A redução da prioridade dos erros históricos continua exigindo dez acertos.
 const NEW_WORD_RECOVERY_STREAK = 10;
 
 let sessionStartTime = null;
@@ -209,6 +217,8 @@ const backFromWordsButton = document.querySelector("#backFromWordsButton");
 const wordsScreenTitle = document.querySelector("#wordsScreenTitle");
 const wordsScreenDescription = document.querySelector("#wordsScreenDescription");
 const wordsDirectionButton = document.querySelector("#wordsDirectionButton");
+const startWrongReviewButton = document.querySelector("#startWrongReviewButton");
+const wrongReviewMessage = document.querySelector("#wrongReviewMessage");
 const wordsCount = document.querySelector("#wordsCount");
 const wordsList = document.querySelector("#wordsList");
 
@@ -300,7 +310,7 @@ function showScreen(screen) {
 
   const shouldShowDeckActions =
     screen === studyScreen &&
-    isNewWordsMode;
+    isProgressiveStudyMode();
 
   newWordsDeckActions.classList.toggle(
     "hidden",
@@ -353,7 +363,7 @@ const uniqueCardsCounter = document.querySelector("#uniqueCardsCounter");
 
 function updateUniqueCardsCounter() {
   const shouldShow =
-    !isNewWordsMode &&
+    !isProgressiveStudyMode() &&
     !studyScreen.classList.contains("hidden");
 
   uniqueCardsCounter.classList.toggle(
@@ -362,7 +372,11 @@ function updateUniqueCardsCounter() {
   );
 
   uniqueCardsCounter.textContent =
-    `Cards diferentes respondidos: ${answeredCardIds.size}`;
+    `Cards diferentes respondidos: ${answeredCardIds.size} / ${getSessionUniqueTotal()}`;
+}
+
+function getSessionUniqueTotal() {
+  return new Set(baseSessionCards.map((card) => String(card.id))).size;
 }
 
 function resetHeldNewWordsSession() {
@@ -383,7 +397,7 @@ function updateHeldNewWordsUI() {
     Boolean(cards[currentIndex]);
 
   holdCurrentWordButton.disabled =
-    !isNewWordsMode ||
+    !isProgressiveStudyMode() ||
     !hasCurrentCard ||
     isChangingCard ||
     writeComparisonDone ||
@@ -858,15 +872,37 @@ function getFilteredCards({ ignoreType = false } = {}) {
 }
 
 function startSession() {
-  resetHeldNewWordsSession();
-  baseSessionCards = getCardsAvailableForDirection(getFilteredCards());
+  const selectedCards = getCardsAvailableForDirection(getFilteredCards());
 
-  if (baseSessionCards.length === 0) {
+  if (selectedCards.length === 0) {
     setupMessage.textContent = "Nenhum card encontrado com esses filtros e essa direção.";
     return;
   }
 
-  if (isNewWordsMode) {
+  isWrongReviewMode = false;
+  beginStudySession(selectedCards);
+}
+
+function startWrongReviewSession() {
+  if (wordsViewMode !== "wrong") return;
+
+  const selectedCards = getCardsAvailableForDirection(getCardsForWordsView());
+
+  if (selectedCards.length === 0) {
+    renderWordsList();
+    return;
+  }
+
+  isWrongReviewMode = true;
+  beginStudySession(selectedCards);
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function beginStudySession(selectedCards) {
+  resetHeldNewWordsSession();
+  baseSessionCards = [...selectedCards];
+
+  if (isProgressiveStudyMode()) {
     startNewWordsSession(baseSessionCards);
   } else {
     cards = buildFirstRoundDeck(baseSessionCards);
@@ -905,9 +941,9 @@ function startNewWordsSession(filteredCards) {
       !heldNewWordIds.has(String(card.id))
   );
 
-  newWordsPool = getNewWordsPool(
-    availableCards
-  );
+  newWordsPool = isWrongReviewMode
+    ? sortCardsByErrors(availableCards, (card) => card.term?.swedish || "")
+    : getNewWordsPool(availableCards);
 
   newWordsActiveCount =
     newWordsPool.length > 0 ? 1 : 0;
@@ -968,13 +1004,32 @@ function updateNewWordProgress(card, isCorrect) {
     pendingHistoricalErrors &&
     cardStats.newWordsCorrectStreak >= NEW_WORD_RECOVERY_STREAK;
 
-  if (reachedRecovery || (previouslyRecovered && !pendingHistoricalErrors)) {
-    if (reachedRecovery) {
-      // Perdoa os erros somente para o cálculo da prioridade.
-      cardStats.priorityWrongForgiven = cardStats.wrong || 0;
-      cardStats.priorityLapsesForgiven = cardStats.lapses || 0;
-    }
+  if (reachedRecovery) {
+    // Perdoa os erros somente para o cálculo da prioridade.
+    cardStats.priorityWrongForgiven = cardStats.wrong || 0;
+    cardStats.priorityLapsesForgiven = cardStats.lapses || 0;
+  }
 
+  // Se houve erro nesta sessão, cinco acertos seguidos bastam para
+  // sair da repetição intensiva e iniciar o atraso de uma palavra nova.
+  // Um novo erro cancela o atraso e zera a sequência em updateCardStats.
+  if (progress.hadWrongAnswer) {
+    if (progress.awaitingConfirmation) {
+      progress.awaitingConfirmation = false;
+      progress.confirmed = true;
+      progress.delayRounds = 0;
+    } else if (
+      !progress.confirmed &&
+      cardStats.newWordsCorrectStreak >= NEW_WORD_RETRY_DELAY_STREAK
+    ) {
+      progress.awaitingConfirmation = true;
+      progress.confirmed = false;
+      progress.delayRounds = NEW_WORD_FIRST_TRY_DELAY;
+    }
+    return;
+  }
+
+  if (reachedRecovery || (previouslyRecovered && !pendingHistoricalErrors)) {
     // Palavra recuperada: volta depois de 15 rodadas.
     progress.awaitingConfirmation = true;
     progress.confirmed = false;
@@ -1076,9 +1131,9 @@ function buildNewWordsRoundDeck(activeCards) {
         (cardStats.priorityWrongForgiven || 0) > 0 ||
         (cardStats.priorityLapsesForgiven || 0) > 0;
 
-      // Enquanto a recuperada aguarda, utiliza palavras
-      // já confirmadas para manter o estudo funcionando.
-      if (isRecovered && progress.delayRounds > 0) {
+      // Enquanto a recuperada ou a palavra liberada após cinco acertos
+      // aguarda, utiliza palavras já confirmadas para manter o estudo.
+      if ((isRecovered || progress.hadWrongAnswer) && progress.delayRounds > 0) {
         const confirmedCards = activeCards.filter((card) =>
           getNewWordProgress(card.id).confirmed
         );
@@ -1333,6 +1388,7 @@ function playPronunciationExample(event) {
 
 function backToSetup() {
   stopStudyTimer();
+  isWrongReviewMode = false;
   resetHeldNewWordsSession();
   showScreen(setupScreen);
 
@@ -1342,31 +1398,12 @@ function backToSetup() {
 }
 
 function repeatSession() {
-  resetHeldNewWordsSession();
   if (baseSessionCards.length === 0) {
     backToSetup();
     return;
   }
 
-  if (isNewWordsMode) {
-    startNewWordsSession(baseSessionCards);
-  } else {
-    cards = buildFirstRoundDeck(baseSessionCards);
-  }
-
-  currentIndex = 0;
-  correctCount = 0;
-  wrongCount = 0;
-  cardsSinceUnseen = 0;
-  sessionAnswers = [];
-  answeredCardIds.clear();
-  answerVisible = false;
-  isChangingCard = false;
-
-  showScreen(studyScreen);
-
-  startStudyTimer();
-  showCard();
+  beginStudySession(baseSessionCards);
 }
 
 function showEmptyDeckState() {
@@ -1470,7 +1507,7 @@ function showCard() {
 
 async function holdCurrentNewWord() {
   if (
-    !isNewWordsMode ||
+    !isProgressiveStudyMode() ||
     isChangingCard ||
     writeComparisonDone ||
     isManagingNewWordsDeck
@@ -1661,7 +1698,9 @@ function restoreHeldNewWords() {
    * sendo estudadas.
    */
   newWordsPool.push(
-    ...shuffleArray(restoredCards)
+    ...(isWrongReviewMode
+      ? sortCardsByErrors(restoredCards, (card) => card.term?.swedish || "")
+      : shuffleArray(restoredCards))
   );
 
   if (
@@ -1882,7 +1921,7 @@ function createStudyOccurrence(card) {
     directionSelect.value === "pt-sv";
 
   // No modo "Novas palavras", sempre usar a forma básica
-  if (isNewWordsMode) {
+  if (isProgressiveStudyMode()) {
     if (isNounWithGender(card)) {
       occurrence._nounForm = "singularIndefinite";
     }
@@ -2147,8 +2186,8 @@ function wait(ms) {
 
 function registerCurrentAnswer(isCorrect) {
   const currentCard = cards[currentIndex];
-  if (!isNewWordsMode) {
-    answeredCardIds.add(String(currentCard.id));
+  answeredCardIds.add(String(currentCard.id));
+  if (!isProgressiveStudyMode()) {
     updateUniqueCardsCounter();
   }
   const wasUnseen = (getCardStats(currentCard.id).seen || 0) === 0;
@@ -2159,7 +2198,7 @@ function registerCurrentAnswer(isCorrect) {
     wrongCount++;
   }
 
-  if (isNewWordsMode) {
+  if (isProgressiveStudyMode()) {
     newWordsRoundResults[String(currentCard.id)] = isCorrect;
     updateNewWordProgress(currentCard, isCorrect);
 
@@ -2186,7 +2225,7 @@ function registerCurrentAnswer(isCorrect) {
 
   updateCardStats(currentCard, isCorrect);
 
-  if (!isNewWordsMode) {
+  if (!isProgressiveStudyMode()) {
     if (wasUnseen) {
       cardsSinceUnseen = 0;
     } else {
@@ -2283,7 +2322,7 @@ function getRecentAccuracy() {
 }
 
 function canIntroduceUnseenCard() {
-  if (isNewWordsMode) {
+  if (isProgressiveStudyMode()) {
     return false;
   }
 
@@ -2359,14 +2398,14 @@ function goToNextCard() {
   if (currentIndex >= cards.length) {
     currentIndex = 0;
 
-    if (isNewWordsMode) {
+    if (isProgressiveStudyMode()) {
       updateNewWordsDeckAfterRound();
     } else {
       cards = buildWeightedDeck(baseSessionCards);
     }
   }
 
-  if (!isNewWordsMode) {
+  if (!isProgressiveStudyMode()) {
     prioritizeUnseenCardIfNeeded();
   }
 
@@ -2558,7 +2597,7 @@ function showSummary() {
   const correctRate = total === 0 ? 0 : Math.round((correctCount / total) * 100);
 
   summaryTotal.textContent = total;
-  summaryUnique.textContent = uniqueTotal;
+  summaryUnique.textContent = `${uniqueTotal} / ${getSessionUniqueTotal()}`;
   summaryCorrect.textContent = correctCount;
   summaryWrong.textContent = wrongCount;
   summaryCorrectRate.textContent = `${correctRate}%`;
@@ -3499,6 +3538,20 @@ function renderWordsList() {
 
   updateWordsScreenText(filteredCards.length);
 
+  const isWrongView = wordsViewMode === "wrong";
+  const eligibleCount = isWrongView
+    ? getCardsAvailableForDirection(filteredCards).length
+    : 0;
+
+  startWrongReviewButton.classList.toggle("hidden", !isWrongView);
+  startWrongReviewButton.disabled = !isWrongView || eligibleCount === 0;
+  wrongReviewMessage.textContent = isWrongView && eligibleCount < filteredCards.length
+    ? (eligibleCount === 0
+      ? "Nenhuma palavra com erro tem áudio para a direção selecionada."
+      : `${eligibleCount} de ${filteredCards.length} palavras têm áudio para a direção selecionada.`)
+    : "";
+  wrongReviewMessage.classList.toggle("hidden", !wrongReviewMessage.textContent);
+
   wordsDirectionButton.textContent =
     wordsDirection === "sv-pt" ?
     "Sueco → Português" :
@@ -3688,27 +3741,24 @@ function createWordLetterGroup(letter, cardList) {
   return details;
 }
 
+function sortCardsByErrors(cardList, getTieText = getWordSortText) {
+  return [...cardList].sort((a, b) => {
+    const aStats = getExistingCardStats(a.id) || {};
+    const bStats = getExistingCardStats(b.id) || {};
+
+    const wrongDifference = (bStats.wrong || 0) - (aStats.wrong || 0);
+    if (wrongDifference !== 0) return wrongDifference;
+
+    const rateDifference = getWrongRate(bStats) - getWrongRate(aStats);
+    if (rateDifference !== 0) return rateDifference;
+
+    return getTieText(a).localeCompare(getTieText(b), "sv-SE");
+  });
+}
+
 function sortCardsForWordsView(cardList) {
   if (wordsViewMode === "wrong") {
-    return [...cardList].sort((a, b) => {
-      const aStats = getExistingCardStats(a.id) || {};
-      const bStats = getExistingCardStats(b.id) || {};
-
-      const wrongDifference = (bStats.wrong || 0) - (aStats.wrong || 0);
-
-      if (wrongDifference !== 0) {
-        return wrongDifference;
-      }
-
-      const aRate = getWrongRate(aStats);
-      const bRate = getWrongRate(bStats);
-
-      if (bRate !== aRate) {
-        return bRate - aRate;
-      }
-
-      return getWordSortText(a).localeCompare(getWordSortText(b), "sv-SE");
-    });
+    return sortCardsByErrors(cardList);
   }
 
   return [...cardList].sort((a, b) => {
@@ -10040,6 +10090,7 @@ pronunciationRulesList.addEventListener("click", playPronunciationExample);
 resetStatsButton.addEventListener("click", resetStats);
 wordsButton.addEventListener("click", () => openWordsScreen("all"));
 wrongWordsButton.addEventListener("click", () => openWordsScreen("wrong"));
+startWrongReviewButton.addEventListener("click", startWrongReviewSession);
 backFromWordsButton.addEventListener("click", backFromWordsScreen);
 wordsDirectionButton.addEventListener("click", toggleWordsDirection);
 wordsList.addEventListener("click", handleWordsListClick);
