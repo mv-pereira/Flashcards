@@ -601,7 +601,7 @@ function updateDailySchedule(cardStats, isCorrect, now = new Date()) {
   schedule.lastReviewedOn = dailyDateKey(now);
 }
 
-function getDailyReviewCards(now = new Date()) {
+function getDailyReviewCards(now = new Date(), shuffleTies = false) {
   const today = dailyDateKey(now);
   const unique = new Map();
   for (const card of allCards) {
@@ -609,10 +609,13 @@ function getDailyReviewCards(now = new Date()) {
     if (!cardStats || !((cardStats.seen || 0) > 0 || (cardStats.correct || 0) + (cardStats.wrong || 0) > 0)) continue;
     if (ensureDailySchedule(cardStats, now).due <= today) unique.set(String(card.id), card);
   }
-  return [...unique.values()].sort((a, b) => {
+  // O sort estável preserva o embaralhamento apenas nos empates de prioridade.
+  const dueCards = [...unique.values()];
+  return (shuffleTies ? shuffleArray(dueCards) : dueCards).sort((a, b) => {
     const dateOrder = stats[String(a.id)].dailyReview.due.localeCompare(stats[String(b.id)].dailyReview.due);
     if (dateOrder) return dateOrder;
-    return getRecentCardResults(stats[String(b.id)]).wrong - getRecentCardResults(stats[String(a.id)]).wrong || a.order - b.order;
+    const errorOrder = getRecentCardResults(stats[String(b.id)]).wrong - getRecentCardResults(stats[String(a.id)]).wrong;
+    return errorOrder || (shuffleTies ? 0 : a.order - b.order);
   });
 }
 
@@ -627,7 +630,7 @@ function updateDailyReviewUI() {
 }
 
 function startDailyReviewSession() {
-  const selected = getCardsAvailableForDirection(getDailyReviewCards());
+  const selected = getCardsAvailableForDirection(getDailyReviewCards(new Date(), true));
   if (!selected.length) { updateDailyReviewUI(); return; }
   isWrongReviewMode = false;
   isDailyReviewMode = true;
