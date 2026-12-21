@@ -46694,8 +46694,8 @@
     "active": true,
     "term": {
       "swedish": "kyckling",
-      "portuguese": "pintinho",
-      "portuguesePlural": "pintinhos",
+      "portuguese": "pintinho / frango",
+      "portuguesePlural": "pintinhos / frangos",
       "portugueseGender": "masculine"
     },
     "grammar": {
@@ -46714,7 +46714,7 @@
         "vocabulário geral"
       ],
       "source": "livro",
-      "chapter": 10,
+      "chapter": 11,
       "sourceTitle": "Abisko är mindre än Kiruna",
       "sourceArtist": null
     },
@@ -49542,6 +49542,4819 @@
       "source": "música",
       "chapter": 10,
       "sourceTitle": "Evangelium",
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1480,
+    "order": 1480,
+    "active": true,
+    "term": {
+      "swedish": "desto",
+      "portuguese": "tanto mais/menos"
+    },
+    "grammar": {
+      "type": "advérbio",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 10,
+      "sourceTitle": "Abisko är mindre än Kiruna",
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1481,
+    "order": 1481,
+    "active": true,
+    "term": {
+      "swedish": "smörgåsbord",
+      "portuguese": "bufê",
+      "portuguesePlural": "bufês",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "smörgåsbord",
+      "definiteSingular": "smörgåsbordet",
+      "definitePlural": "smörgåsborden",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1482,
+    "order": 1482,
+    "active": true,
+    "term": {
+      "swedish": "julbord",
+      "portuguese": "bufê de Natal",
+      "portuguesePlural": "bufês de Natal",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "julbord",
+      "definiteSingular": "julbordet",
+      "definitePlural": "julborden",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1483,
+    "order": 1483,
+    "active": true,
+    "term": {
+      "swedish": "husmanskost",
+      "portuguese": "comida caseira tradicional",
+      "portuguesePlural": "comidas caseiras tradicionais",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "husmanskosten",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1484,
+    "order": 1484,
+    "active": true,
+    "term": {
+      "swedish": "potatis",
+      "portuguese": "batata",
+      "portuguesePlural": "batatas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "potatisar",
+      "definiteSingular": "potatisen",
+      "definitePlural": "potatisarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1485,
+    "order": 1485,
+    "active": true,
+    "term": {
+      "swedish": "kött",
+      "portuguese": "carne",
+      "portuguesePlural": "carnes",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": null,
+      "definiteSingular": "köttet",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1486,
+    "order": 1486,
+    "active": true,
+    "term": {
+      "swedish": "när svenskar firar",
+      "portuguese": "quando os suecos celebram"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1487,
+    "order": 1487,
+    "active": true,
+    "term": {
+      "swedish": "jul och midsommar",
+      "portuguese": "Natal e solstício de verão"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1488,
+    "order": 1488,
+    "active": true,
+    "term": {
+      "swedish": "inlagd sill",
+      "portuguese": "arenque em conserva"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1489,
+    "order": 1489,
+    "active": true,
+    "term": {
+      "swedish": "knäckebröd",
+      "portuguese": "pão crocante de centeio",
+      "portuguesePlural": "pães crocantes de centeio",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "knäckebröd",
+      "definiteSingular": "knäckebrödet",
+      "definitePlural": "knäckebröden",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1490,
+    "order": 1490,
+    "active": true,
+    "term": {
+      "swedish": "lax",
+      "portuguese": "salmão",
+      "portuguesePlural": "salmões",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "laxar",
+      "definiteSingular": "laxen",
+      "definitePlural": "laxarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1491,
+    "order": 1491,
+    "active": true,
+    "term": {
+      "swedish": "festmat",
+      "portuguese": "comida festiva",
+      "portuguesePlural": "comidas festivas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "festmaten",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1492,
+    "order": 1492,
+    "active": true,
+    "term": {
+      "swedish": "löjrom",
+      "portuguese": "ovas de corégono-branco",
+      "portuguesePlural": null,
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "löjrommen",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1493,
+    "order": 1493,
+    "active": true,
+    "term": {
+      "swedish": "siklöja",
+      "portuguese": "corégono-branco",
+      "portuguesePlural": "corégonos-brancos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "siklöjor",
+      "definiteSingular": "siklöjan",
+      "definitePlural": "siklöjorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1494,
+    "order": 1494,
+    "active": true,
+    "term": {
+      "swedish": "Bottenviken",
+      "portuguese": "Baía de Bótnia",
+      "portugueseGender": "feminine",
+      "portuguesePlural": null
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "Bottenviken",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1495,
+    "order": 1495,
+    "active": true,
+    "term": {
+      "swedish": "Kalix Löjrom",
+      "portuguese": "ovas de corégono-branco de Kalix",
+      "portugueseGender": "feminine",
+      "portuguesePlural": null
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1496,
+    "order": 1496,
+    "active": true,
+    "term": {
+      "swedish": "Nobelbanketten",
+      "portuguese": "banquete do Prêmio Nobel",
+      "portugueseGender": "masculine",
+      "portuguesePlural": null
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "Nobelbanketten",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1497,
+    "order": 1497,
+    "active": true,
+    "term": {
+      "swedish": "eftersom",
+      "portuguese": "porque"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1498,
+    "order": 1498,
+    "active": true,
+    "term": {
+      "swedish": "snabbmat",
+      "portuguese": "comida rápida",
+      "portuguesePlural": "comidas rápidas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "snabbmaten",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1499,
+    "order": 1499,
+    "active": true,
+    "term": {
+      "swedish": "pizza",
+      "portuguese": "pizza",
+      "portuguesePlural": "pizzas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "pizzor",
+      "definiteSingular": "pizzan",
+      "definitePlural": "pizzorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1500,
+    "order": 1500,
+    "active": true,
+    "term": {
+      "swedish": "hamburgare",
+      "portuguese": "hambúrguer",
+      "portuguesePlural": "hambúrgueres",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "hamburgare",
+      "definiteSingular": "hamburgaren",
+      "definitePlural": "hamburgarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1501,
+    "order": 1501,
+    "active": true,
+    "term": {
+      "swedish": "falafel",
+      "portuguese": "faláfel",
+      "portuguesePlural": "faláfeis",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "falaflar",
+      "definiteSingular": "falafeln",
+      "definitePlural": "falaflarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1502,
+    "order": 1502,
+    "active": true,
+    "term": {
+      "swedish": "kebab",
+      "portuguese": "kebab",
+      "portuguesePlural": "kebabs",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "kebaber",
+      "definiteSingular": "kebaben",
+      "definitePlural": "kebaberna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1503,
+    "order": 1503,
+    "active": true,
+    "term": {
+      "swedish": "om man vill ha hämtmat",
+      "portuguese": "se quiser comida para viagem"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1504,
+    "order": 1504,
+    "active": true,
+    "term": {
+      "swedish": "sushi",
+      "portuguese": "sushi",
+      "portuguesePlural": "sushis",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "sushin",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1505,
+    "order": 1505,
+    "active": true,
+    "term": {
+      "swedish": "thaimat",
+      "portuguese": "comida tailandesa",
+      "portuguesePlural": "comidas tailandesas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "thaimaten",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1506,
+    "order": 1506,
+    "active": true,
+    "term": {
+      "swedish": "rätt",
+      "portuguese": "prato",
+      "portuguesePlural": "pratos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "rätter",
+      "definiteSingular": "rätten",
+      "definitePlural": "rätterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1507,
+    "order": 1507,
+    "active": true,
+    "term": {
+      "swedish": "spaghetti och köttfärssås",
+      "portuguese": "espaguete com molho de carne moída"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1508,
+    "order": 1508,
+    "active": true,
+    "term": {
+      "swedish": "falukorv och makaroner",
+      "portuguese": "linguiça de Falun e macarrão"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1509,
+    "order": 1509,
+    "active": true,
+    "term": {
+      "swedish": "pannkaka",
+      "portuguese": "panqueca",
+      "portuguesePlural": "panquecas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "pannkakor",
+      "definiteSingular": "pannkakan",
+      "definitePlural": "pannkakorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1510,
+    "order": 1510,
+    "active": true,
+    "term": {
+      "swedish": "sylt",
+      "portuguese": "geleia",
+      "portuguesePlural": "geleias",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "sylter",
+      "definiteSingular": "sylten",
+      "definitePlural": "sylterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1511,
+    "order": 1511,
+    "active": true,
+    "term": {
+      "swedish": "grädde",
+      "portuguese": "creme de leite",
+      "portuguesePlural": "cremes de leite",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "grädden",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1512,
+    "order": 1512,
+    "active": true,
+    "term": {
+      "swedish": "ekologisk mat",
+      "portuguese": "comida orgânica"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1513,
+    "order": 1513,
+    "active": true,
+    "term": {
+      "swedish": "vegetarian",
+      "portuguese": "vegetariano",
+      "portuguesePlural": "vegetarianos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "vegetarianer",
+      "definiteSingular": "vegetarianen",
+      "definitePlural": "vegetarianerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1514,
+    "order": 1514,
+    "active": true,
+    "term": {
+      "swedish": "förrätt",
+      "portuguese": "entrada",
+      "portuguesePlural": "entradas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "förrätter",
+      "definiteSingular": "förrätten",
+      "definitePlural": "förrätterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1515,
+    "order": 1515,
+    "active": true,
+    "term": {
+      "swedish": "toast skagen",
+      "portuguese": "camarões com creme azedo sobre torrada"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1516,
+    "order": 1516,
+    "active": true,
+    "term": {
+      "swedish": "s.o.s (smör, ost, sill)",
+      "portuguese": "entrada de manteiga, queijo, arenque e pão crocante"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1517,
+    "order": 1517,
+    "active": true,
+    "term": {
+      "swedish": "soppa",
+      "portuguese": "sopa",
+      "portuguesePlural": "sopas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "soppor",
+      "definiteSingular": "soppan",
+      "definitePlural": "sopporna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1518,
+    "order": 1518,
+    "active": true,
+    "term": {
+      "swedish": "huvudrätt",
+      "portuguese": "prato principal",
+      "portuguesePlural": "pratos principais",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "huvudrätter",
+      "definiteSingular": "huvudrätten",
+      "definitePlural": "huvudrätterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1519,
+    "order": 1519,
+    "active": true,
+    "term": {
+      "swedish": "köttbulle",
+      "portuguese": "almôndega",
+      "portuguesePlural": "almôndegas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "köttbullar",
+      "definiteSingular": "köttbullen",
+      "definitePlural": "köttbullarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1520,
+    "order": 1520,
+    "active": true,
+    "term": {
+      "swedish": "lingonsylt",
+      "portuguese": "geleia de mirtilo-vermelho",
+      "portuguesePlural": "geleias de mirtilo-vermelho",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "lingonsylter",
+      "definiteSingular": "lingonsylten",
+      "definitePlural": "lingonsylterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1521,
+    "order": 1521,
+    "active": true,
+    "term": {
+      "swedish": "kokt potatis",
+      "portuguese": "batata cozida"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1522,
+    "order": 1522,
+    "active": true,
+    "term": {
+      "swedish": "grillad lax",
+      "portuguese": "salmão grelhado"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1523,
+    "order": 1523,
+    "active": true,
+    "term": {
+      "swedish": "röding",
+      "portuguese": "truta-do-ártico",
+      "portuguesePlural": "trutas-do-ártico",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "rödingar",
+      "definiteSingular": "rödingen",
+      "definitePlural": "rödingarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1524,
+    "order": 1524,
+    "active": true,
+    "term": {
+      "swedish": "torsk",
+      "portuguese": "bacalhau",
+      "portuguesePlural": "bacalhaus",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "torskar",
+      "definiteSingular": "torsken",
+      "definitePlural": "torskarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1525,
+    "order": 1525,
+    "active": true,
+    "term": {
+      "swedish": "stekt strömming",
+      "portuguese": "arenque frito"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1526,
+    "order": 1526,
+    "active": true,
+    "term": {
+      "swedish": "räka",
+      "portuguese": "camarão",
+      "portuguesePlural": "camarões",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "räkor",
+      "definiteSingular": "räkan",
+      "definitePlural": "räkorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1527,
+    "order": 1527,
+    "active": true,
+    "term": {
+      "swedish": "mussla",
+      "portuguese": "mexilhão",
+      "portuguesePlural": "mexilhões",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "musslor",
+      "definiteSingular": "musslan",
+      "definitePlural": "musslorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1528,
+    "order": 1528,
+    "active": true,
+    "term": {
+      "swedish": "hummer",
+      "portuguese": "lagosta",
+      "portuguesePlural": "lagostas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "humrar",
+      "definiteSingular": "hummern",
+      "definitePlural": "humrarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1529,
+    "order": 1529,
+    "active": true,
+    "term": {
+      "swedish": "ostron",
+      "portuguese": "ostra",
+      "portuguesePlural": "ostras",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "ostron",
+      "definiteSingular": "ostronet",
+      "definitePlural": "ostronen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1530,
+    "order": 1530,
+    "active": true,
+    "term": {
+      "swedish": "efterrätt",
+      "portuguese": "sobremesa",
+      "portuguesePlural": "sobremesas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "efterrätter",
+      "definiteSingular": "efterrätten",
+      "definitePlural": "efterrätterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1531,
+    "order": 1531,
+    "active": true,
+    "term": {
+      "swedish": "crème brûlée",
+      "portuguese": "creme queimado",
+      "portuguesePlural": "cremes queimados",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "crème brûléer",
+      "definiteSingular": "crème brûléen",
+      "definitePlural": "crème brûléerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1532,
+    "order": 1532,
+    "active": true,
+    "term": {
+      "swedish": "marängsviss",
+      "portuguese": "sobremesa de suspiro, chantilly e calda de chocolate",
+      "portuguesePlural": "sobremesas de suspiro, chantilly e calda de chocolate",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "marängsvissar",
+      "definiteSingular": "marängsvissen",
+      "definitePlural": "marängsvissarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1533,
+    "order": 1533,
+    "active": true,
+    "term": {
+      "swedish": "äppelpaj",
+      "portuguese": "torta de maçã",
+      "portuguesePlural": "tortas de maçã",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "äppelpajer",
+      "definiteSingular": "äppelpajen",
+      "definitePlural": "äppelpajerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1534,
+    "order": 1534,
+    "active": true,
+    "term": {
+      "swedish": "glass",
+      "portuguese": "sorvete",
+      "portuguesePlural": "sorvetes",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "glassar",
+      "definiteSingular": "glassen",
+      "definitePlural": "glassarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1535,
+    "order": 1535,
+    "active": true,
+    "term": {
+      "swedish": "choklad",
+      "portuguese": "chocolate",
+      "portuguesePlural": "chocolates",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "choklader",
+      "definiteSingular": "chokladen",
+      "definitePlural": "chokladerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1536,
+    "order": 1536,
+    "active": true,
+    "term": {
+      "swedish": "Kan vi beställa?",
+      "portuguese": "Podemos fazer o pedido?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1537,
+    "order": 1537,
+    "active": true,
+    "term": {
+      "swedish": "Kan vi få ...?",
+      "portuguese": "Podemos pedir ...?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1538,
+    "order": 1538,
+    "active": true,
+    "term": {
+      "swedish": "Jag är hungrig.",
+      "portuguese": "Estou com fome."
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1539,
+    "order": 1539,
+    "active": true,
+    "term": {
+      "swedish": "Jag är mätt.",
+      "portuguese": "Estou satisfeito."
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1540,
+    "order": 1540,
+    "active": true,
+    "term": {
+      "swedish": "Något att dricka?",
+      "portuguese": "Algo para beber?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1541,
+    "order": 1541,
+    "active": true,
+    "term": {
+      "swedish": "Hoppas det ska smaka.",
+      "portuguese": "Espero que esteja gostoso."
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1542,
+    "order": 1542,
+    "active": true,
+    "term": {
+      "swedish": "Smakade det bra?",
+      "portuguese": "Estava gostoso?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1543,
+    "order": 1543,
+    "active": true,
+    "term": {
+      "swedish": "Kan vi få betala?",
+      "portuguese": "Podemos pagar?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1544,
+    "order": 1544,
+    "active": true,
+    "term": {
+      "swedish": "Kan vi få notan?",
+      "portuguese": "Podemos pedir a conta?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1545,
+    "order": 1545,
+    "active": true,
+    "term": {
+      "swedish": "Kort eller kontant?",
+      "portuguese": "Cartão ou dinheiro?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1546,
+    "order": 1546,
+    "active": true,
+    "term": {
+      "swedish": "Vill ni ha kvittot?",
+      "portuguese": "Vocês querem o recibo?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1547,
+    "order": 1547,
+    "active": true,
+    "term": {
+      "swedish": "medan",
+      "portuguese": "enquanto"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1548,
+    "order": 1548,
+    "active": true,
+    "term": {
+      "swedish": "Har ni bestämt er?",
+      "portuguese": "Vocês já decidiram?"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1549,
+    "order": 1549,
+    "active": true,
+    "term": {
+      "swedish": "Jag är sugen på ...",
+      "portuguese": "Estou com vontade de ..."
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1550,
+    "order": 1550,
+    "active": true,
+    "term": {
+      "swedish": "Det låter som en bra idé.",
+      "portuguese": "Parece uma boa ideia."
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1551,
+    "order": 1551,
+    "active": true,
+    "term": {
+      "swedish": "kaffe på maten",
+      "portuguese": "café após a refeição"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1552,
+    "order": 1552,
+    "active": true,
+    "term": {
+      "swedish": "utan",
+      "portuguese": "sem"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1553,
+    "order": 1553,
+    "active": true,
+    "term": {
+      "swedish": "lägga i dricks",
+      "portuguese": "dar gorjeta"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1554,
+    "order": 1554,
+    "active": true,
+    "term": {
+      "swedish": "vin",
+      "portuguese": "vinho",
+      "portuguesePlural": "vinhos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "viner",
+      "definiteSingular": "vinet",
+      "definitePlural": "vinerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1555,
+    "order": 1555,
+    "active": true,
+    "term": {
+      "swedish": "husets röda/vita",
+      "portuguese": "vinho tinto/branco da casa"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1556,
+    "order": 1556,
+    "active": true,
+    "term": {
+      "swedish": "en stor stark",
+      "portuguese": "um copo grande de chope"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1557,
+    "order": 1557,
+    "active": true,
+    "term": {
+      "swedish": "en dagens",
+      "portuguese": "vinho branco com água gaseificada"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1558,
+    "order": 1558,
+    "active": true,
+    "term": {
+      "swedish": "alkoholfritt",
+      "portuguese": "sem álcool"
+    },
+    "grammar": {
+      "type": "adjetivo",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1559,
+    "order": 1559,
+    "active": true,
+    "term": {
+      "swedish": "mineralvatten",
+      "portuguese": "água mineral com gás",
+      "portuguesePlural": "águas minerais com gás",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "mineralvatten",
+      "definiteSingular": "mineralvattnet",
+      "definitePlural": "mineralvattnen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1560,
+    "order": 1560,
+    "active": true,
+    "term": {
+      "swedish": "ifall",
+      "portuguese": "caso"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1561,
+    "order": 1561,
+    "active": true,
+    "term": {
+      "swedish": "därför att",
+      "portuguese": "porque"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1562,
+    "order": 1562,
+    "active": true,
+    "term": {
+      "swedish": "för att",
+      "portuguese": "a fim de"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1563,
+    "order": 1563,
+    "active": true,
+    "term": {
+      "swedish": "så att",
+      "portuguese": "de modo que"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1564,
+    "order": 1564,
+    "active": true,
+    "term": {
+      "swedish": "inte/aldrig ... förrän",
+      "portuguese": "não/nunca ... antes de"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1565,
+    "order": 1565,
+    "active": true,
+    "term": {
+      "swedish": "trots att",
+      "portuguese": "embora"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1566,
+    "order": 1566,
+    "active": true,
+    "term": {
+      "swedish": "även om",
+      "portuguese": "mesmo que"
+    },
+    "grammar": {
+      "type": "outros",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "gramática funcional"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1567,
+    "order": 1567,
+    "active": true,
+    "term": {
+      "swedish": "mjöl",
+      "portuguese": "farinha",
+      "portuguesePlural": "farinhas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": null,
+      "definiteSingular": "mjölet",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1568,
+    "order": 1568,
+    "active": true,
+    "term": {
+      "swedish": "ägg",
+      "portuguese": "ovo",
+      "portuguesePlural": "ovos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "ägg",
+      "definiteSingular": "ägget",
+      "definitePlural": "äggen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1569,
+    "order": 1569,
+    "active": true,
+    "term": {
+      "swedish": "havregryn",
+      "portuguese": "floco de aveia",
+      "portuguesePlural": "flocos de aveia",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "havregryn",
+      "definiteSingular": "havregrynet",
+      "definitePlural": "havregrynen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1570,
+    "order": 1570,
+    "active": true,
+    "term": {
+      "swedish": "socker",
+      "portuguese": "açúcar",
+      "portuguesePlural": "açúcares",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": null,
+      "definiteSingular": "sockret",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1571,
+    "order": 1571,
+    "active": true,
+    "term": {
+      "swedish": "salt",
+      "portuguese": "sal",
+      "portuguesePlural": "sais",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "salter",
+      "definiteSingular": "saltet",
+      "definitePlural": "salterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1572,
+    "order": 1572,
+    "active": true,
+    "term": {
+      "swedish": "peppar",
+      "portuguese": "pimenta",
+      "portuguesePlural": "pimentas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "pepparn",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1573,
+    "order": 1573,
+    "active": true,
+    "term": {
+      "swedish": "krydda",
+      "portuguese": "especiaria",
+      "portuguesePlural": "especiarias",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "kryddor",
+      "definiteSingular": "kryddan",
+      "definitePlural": "kryddorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1574,
+    "order": 1574,
+    "active": true,
+    "term": {
+      "swedish": "buljong",
+      "portuguese": "caldo",
+      "portuguesePlural": "caldos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "buljonger",
+      "definiteSingular": "buljongen",
+      "definitePlural": "buljongerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1575,
+    "order": 1575,
+    "active": true,
+    "term": {
+      "swedish": "olja",
+      "portuguese": "óleo",
+      "portuguesePlural": "óleos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "oljor",
+      "definiteSingular": "oljan",
+      "definitePlural": "oljorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1576,
+    "order": 1576,
+    "active": true,
+    "term": {
+      "swedish": "vinäger",
+      "portuguese": "vinagre",
+      "portuguesePlural": "vinagres",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "vinägrar",
+      "definiteSingular": "vinägern",
+      "definitePlural": "vinägrarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1577,
+    "order": 1577,
+    "active": true,
+    "term": {
+      "swedish": "honung",
+      "portuguese": "mel",
+      "portuguesePlural": "méis",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": null,
+      "definiteSingular": "honungen",
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1578,
+    "order": 1578,
+    "active": true,
+    "term": {
+      "swedish": "burk",
+      "portuguese": "pote / lata",
+      "portuguesePlural": "potes / latas",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "burkar",
+      "definiteSingular": "burken",
+      "definitePlural": "burkarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1579,
+    "order": 1579,
+    "active": true,
+    "term": {
+      "swedish": "tub",
+      "portuguese": "tubo",
+      "portuguesePlural": "tubos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "tuber",
+      "definiteSingular": "tuben",
+      "definitePlural": "tuberna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1580,
+    "order": 1580,
+    "active": true,
+    "term": {
+      "swedish": "flaska",
+      "portuguese": "garrafa",
+      "portuguesePlural": "garrafas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "flaskor",
+      "definiteSingular": "flaskan",
+      "definitePlural": "flaskorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1581,
+    "order": 1581,
+    "active": true,
+    "term": {
+      "swedish": "ask",
+      "portuguese": "caixa pequena",
+      "portuguesePlural": "caixas pequenas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "askar",
+      "definiteSingular": "asken",
+      "definitePlural": "askarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1582,
+    "order": 1582,
+    "active": true,
+    "term": {
+      "swedish": "påse",
+      "portuguese": "saco",
+      "portuguesePlural": "sacos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "påsar",
+      "definiteSingular": "påsen",
+      "definitePlural": "påsarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1583,
+    "order": 1583,
+    "active": true,
+    "term": {
+      "swedish": "kryddmått",
+      "portuguese": "medida de tempero (1 ml)",
+      "portuguesePlural": "medidas de tempero",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "kryddmått",
+      "definiteSingular": "kryddmåttet",
+      "definitePlural": "kryddmåtten",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1584,
+    "order": 1584,
+    "active": true,
+    "term": {
+      "swedish": "tesked",
+      "portuguese": "colher de chá (5 ml)",
+      "portuguesePlural": "colheres de chá",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "teskedar",
+      "definiteSingular": "teskeden",
+      "definitePlural": "teskedarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1585,
+    "order": 1585,
+    "active": true,
+    "term": {
+      "swedish": "matsked",
+      "portuguese": "colher de sopa (15 ml)",
+      "portuguesePlural": "colheres de sopa",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "matskedar",
+      "definiteSingular": "matskeden",
+      "definitePlural": "matskedarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1586,
+    "order": 1586,
+    "active": true,
+    "term": {
+      "swedish": "milliliter",
+      "portuguese": "mililitro",
+      "portuguesePlural": "mililitros",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "milliliter",
+      "definiteSingular": "millilitern",
+      "definitePlural": "milliliterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1587,
+    "order": 1587,
+    "active": true,
+    "term": {
+      "swedish": "centiliter",
+      "portuguese": "centilitro",
+      "portuguesePlural": "centilitros",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "centiliter",
+      "definiteSingular": "centilitern",
+      "definitePlural": "centiliterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1588,
+    "order": 1588,
+    "active": true,
+    "term": {
+      "swedish": "deciliter",
+      "portuguese": "decilitro (100 ml)",
+      "portuguesePlural": "decilitros",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "deciliter",
+      "definiteSingular": "decilitern",
+      "definitePlural": "deciliterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1589,
+    "order": 1589,
+    "active": true,
+    "term": {
+      "swedish": "liter",
+      "portuguese": "litro",
+      "portuguesePlural": "litros",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "liter",
+      "definiteSingular": "litern",
+      "definitePlural": "literna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1590,
+    "order": 1590,
+    "active": true,
+    "term": {
+      "swedish": "gram",
+      "portuguese": "grama",
+      "portuguesePlural": "gramas",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "gram",
+      "definiteSingular": "grammet",
+      "definitePlural": "grammen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1591,
+    "order": 1591,
+    "active": true,
+    "term": {
+      "swedish": "hekto",
+      "portuguese": "hectograma (100 g)",
+      "portuguesePlural": "hectogramas",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "hekton",
+      "definiteSingular": "hektot",
+      "definitePlural": "hektona",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1592,
+    "order": 1592,
+    "active": true,
+    "term": {
+      "swedish": "kilo",
+      "portuguese": "quilograma",
+      "portuguesePlural": "quilogramas",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "kilon",
+      "definiteSingular": "kilot",
+      "definitePlural": "kilona",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1593,
+    "order": 1593,
+    "active": true,
+    "term": {
+      "swedish": "ton",
+      "portuguese": "tonelada",
+      "portuguesePlural": "toneladas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "ton",
+      "definiteSingular": "tonnet",
+      "definitePlural": "tonnen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "vocabulário geral"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1594,
+    "order": 1594,
+    "active": true,
+    "term": {
+      "swedish": "det vanliga",
+      "portuguese": "o habitual"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1595,
+    "order": 1595,
+    "active": true,
+    "term": {
+      "swedish": "färdig",
+      "portuguese": "pronto"
+    },
+    "grammar": {
+      "type": "adjetivo",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1596,
+    "order": 1596,
+    "active": true,
+    "term": {
+      "swedish": "följa med",
+      "portuguese": "ir junto",
+      "portugueseInfinitive": "ir junto",
+      "portuguesePresent": "vai junto",
+      "portuguesePast": "foi junto",
+      "portugueseSupine": "ido junto"
+    },
+    "grammar": {
+      "type": "verbo",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": "följa med",
+      "present": "följer med",
+      "past": "följde med",
+      "supine": "följt med",
+      "imperative": "följ med"
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1597,
+    "order": 1597,
+    "active": true,
+    "term": {
+      "swedish": "nästan färdig",
+      "portuguese": "quase pronto"
+    },
+    "grammar": {
+      "type": "expressão",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "dia a dia"
+      ],
+      "source": "livro",
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1598,
+    "order": 1598,
+    "active": true,
+    "term": {
+      "swedish": "trä",
+      "portuguese": "madeira",
+      "portuguesePlural": "madeiras",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "trän",
+      "definiteSingular": "träet",
+      "definitePlural": "träna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1599,
+    "order": 1599,
+    "active": true,
+    "term": {
+      "swedish": "lim",
+      "portuguese": "cola",
+      "portuguesePlural": "colas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "lim",
+      "definiteSingular": "limmet",
+      "definitePlural": "limmen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1600,
+    "order": 1600,
+    "active": true,
+    "term": {
+      "swedish": "sträng",
+      "portuguese": "corda",
+      "portuguesePlural": "cordas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "strängar",
+      "definiteSingular": "strängen",
+      "definitePlural": "strängarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1601,
+    "order": 1601,
+    "active": true,
+    "term": {
+      "swedish": "hammare",
+      "portuguese": "martelo",
+      "portuguesePlural": "martelos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "hammare",
+      "definiteSingular": "hammaren",
+      "definitePlural": "hammarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1602,
+    "order": 1602,
+    "active": true,
+    "term": {
+      "swedish": "såg",
+      "portuguese": "serrote",
+      "portuguesePlural": "serrotes",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "sågar",
+      "definiteSingular": "sågen",
+      "definitePlural": "sågarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1603,
+    "order": 1603,
+    "active": true,
+    "term": {
+      "swedish": "hyvel",
+      "portuguese": "plaina",
+      "portuguesePlural": "plainas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "hyvlar",
+      "definiteSingular": "hyveln",
+      "definitePlural": "hyvlarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1604,
+    "order": 1604,
+    "active": true,
+    "term": {
+      "swedish": "stämjärn",
+      "portuguese": "formão",
+      "portuguesePlural": "formões",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "stämjärn",
+      "definiteSingular": "stämjärnet",
+      "definitePlural": "stämjärnen",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1605,
+    "order": 1605,
+    "active": true,
+    "term": {
+      "swedish": "skruv",
+      "portuguese": "parafuso",
+      "portuguesePlural": "parafusos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "skruvar",
+      "definiteSingular": "skruven",
+      "definitePlural": "skruvarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1606,
+    "order": 1606,
+    "active": true,
+    "term": {
+      "swedish": "spik",
+      "portuguese": "prego",
+      "portuguesePlural": "pregos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "spikar",
+      "definiteSingular": "spiken",
+      "definitePlural": "spikarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1607,
+    "order": 1607,
+    "active": true,
+    "term": {
+      "swedish": "sandpapper",
+      "portuguese": "lixa",
+      "portuguesePlural": "lixas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "sandpapper",
+      "definiteSingular": "sandpappret",
+      "definitePlural": "sandpappren",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1608,
+    "order": 1608,
+    "active": true,
+    "term": {
+      "swedish": "cembalo",
+      "portuguese": "cravo",
+      "portuguesePlural": "cravos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "cembalor",
+      "definiteSingular": "cembalon",
+      "definitePlural": "cembalorna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1609,
+    "order": 1609,
+    "active": true,
+    "term": {
+      "swedish": "klavikord",
+      "portuguese": "clavicórdio",
+      "portuguesePlural": "clavicórdios",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "klavikord",
+      "definiteSingular": "klavikordet",
+      "definitePlural": "klavikorden",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1610,
+    "order": 1610,
+    "active": true,
+    "term": {
+      "swedish": "hammarklaver",
+      "portuguese": "fortepiano",
+      "portuguesePlural": "fortepianos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "ett",
+      "plural": "hammarklaver",
+      "definiteSingular": "hammarklaveret",
+      "definitePlural": "hammarklaveren",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1611,
+    "order": 1611,
+    "active": true,
+    "term": {
+      "swedish": "instrumentmakare",
+      "portuguese": "construtor de instrumentos",
+      "portuguesePlural": "construtores de instrumentos",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "instrumentmakare",
+      "definiteSingular": "instrumentmakaren",
+      "definitePlural": "instrumentmakarna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1612,
+    "order": 1612,
+    "active": true,
+    "term": {
+      "swedish": "tangent",
+      "portuguese": "tecla",
+      "portuguesePlural": "teclas",
+      "portugueseGender": "feminine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "tangenter",
+      "definiteSingular": "tangenten",
+      "definitePlural": "tangenterna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1613,
+    "order": 1613,
+    "active": true,
+    "term": {
+      "swedish": "klaviatur",
+      "portuguese": "teclado",
+      "portuguesePlural": "teclados",
+      "portugueseGender": "masculine"
+    },
+    "grammar": {
+      "type": "substantivo",
+      "gender": "en",
+      "plural": "klaviaturer",
+      "definiteSingular": "klaviaturen",
+      "definitePlural": "klaviaturerna",
+      "infinitive": null,
+      "present": null,
+      "past": null,
+      "supine": null
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1614,
+    "order": 1614,
+    "active": true,
+    "term": {
+      "swedish": "stämma",
+      "portuguese": "afinar",
+      "portugueseInfinitive": "afinar",
+      "portuguesePresent": "afina",
+      "portuguesePast": "afinou",
+      "portugueseSupine": "afinado"
+    },
+    "grammar": {
+      "type": "verbo",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": "stämma",
+      "present": "stämmer",
+      "imperative": "stäm",
+      "past": "stämde",
+      "supine": "stämt"
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
+      "sourceArtist": null
+    },
+    "media": {
+      "audio": {
+        "src": null
+      }
+    }
+  },
+  {
+    "id": 1615,
+    "order": 1615,
+    "active": true,
+    "term": {
+      "swedish": "slipa",
+      "portuguese": "lixar",
+      "portugueseInfinitive": "lixar",
+      "portuguesePresent": "lixa",
+      "portuguesePast": "lixou",
+      "portugueseSupine": "lixado"
+    },
+    "grammar": {
+      "type": "verbo",
+      "gender": null,
+      "plural": null,
+      "definiteSingular": null,
+      "definitePlural": null,
+      "infinitive": "slipa",
+      "present": "slipar",
+      "imperative": "slipa",
+      "past": "slipade",
+      "supine": "slipat"
+    },
+    "classification": {
+      "themes": [
+        "trabalho e estudo"
+      ],
+      "source": null,
+      "chapter": 11,
+      "sourceTitle": null,
       "sourceArtist": null
     },
     "media": {
